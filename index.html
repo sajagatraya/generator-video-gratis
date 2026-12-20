@@ -48,7 +48,7 @@ footer{margin-top:40px;border-top:2px solid var(--soft);padding-top:16px;color:v
 .zip-note{color:var(--muted);font-size:.87rem;margin-top:12px}
 .hero{display:none;margin-top:14px;background:var(--lime);color:#152219;border:2px solid var(--line);border-radius:16px;padding:16px}
 .hero.show{display:block}.hero h2{margin:0 0 6px;font-size:1.3rem}.hero p{margin:0}.hero .hero-tips{margin-top:8px;font-size:.92rem}
-</style></head><body><main class="wrap">
+body.panel-mode #sort,body.panel-mode #cat{display:none}body.panel-mode .frow{grid-template-columns:1fr}.zip-card{scroll-margin-top:190px}body.panel-mode .zip-card{scroll-margin-top:140px}@media(max-width:640px){.filters{padding:6px 0 6px}.zip-card{scroll-margin-top:170px}body.panel-mode .zip-card{scroll-margin-top:125px}}</style></head><body><main class="wrap">
 <p class="dateline"><a class="tag" href="https://sajagatraya.github.io/" style="text-decoration:none">🏠 Beranda SAJAGAT</a><span class="tag">SAJAGAT-RAYA</span><span class="tag">Diperbarui 20 Desember 2026 · sisir 12 jam sore: + blubiu, Pixazo, Clueso, boqo</span><span>Sumber resmi tiap platform · buat TikTok 9:16 + affiliate dari Indonesia</span></p>
 <h1>Generator video AI gratisan: <span class="hl">760 platform disisir</span></h1>
 <p class="lede"><strong>418 platform umum</strong> di ranking utama + <strong>342 platform</strong> di tab 🔞 Dewasa &amp; Face Swap terpisah. Tab 🖼️ Gambar gratis (13 generator start-frame) di luar hitungan video ini.</p>
@@ -576,7 +576,7 @@ comm:{t:'💰 Boleh komersial',d:'Hasil gratisnya boleh dipakai buat jualan/affi
 nocard:{t:'🆓 Tanpa kartu',d:'Bisa daftar dan pakai gratis tanpa kartu kredit/debit. Aman dari trial yang diam-diam narik saldo kalau lupa cancel.',tips:'💡 Kalau platform minta kartu buat “trial gratis”, anggap itu berbayar — yang di tab ini nggak begitu.'}
 };
 function render(){
- var zipMode=(tab==='zip'||tab==='apk'||tab==='dewasa');
+ var zipMode=(tab==='zip'||tab==='apk'||tab==='dewasa');document.body.classList.toggle('panel-mode',zipMode);
  document.getElementById('zipPanel').className='zip-panel'+(tab==='zip'?' show':'');
  document.getElementById('apkPanel').className='zip-panel'+(tab==='apk'?' show':'');document.getElementById('dewasaPanel').className='zip-panel'+(tab==='dewasa'?' show':'');
  grid.style.display=zipMode?'none':'';
