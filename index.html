@@ -10,7 +10,7 @@
 .tag{border:1.5px solid var(--line);border-radius:999px;padding:3px 11px;font-weight:800;background:var(--card);font-size:.82rem}
 .dateline{display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:var(--muted);font-size:.85rem;margin-bottom:14px}
 h1{font-size:clamp(1.9rem,6vw,3.2rem);line-height:1.2;margin:0 0 12px;max-width:20ch}h1 .hl{background:var(--lime);color:#152219;padding:0 .18em;border-radius:6px}
-.lede{max-width:70ch;margin:0 0 18px}.bebas.risiko{background:#7f1d1d;color:#fee2e2}.bebas{display:inline-block;background:#14532d;color:#dcfce7;border-radius:999px;padding:4px 12px;font-weight:700;font-size:.9rem;margin:4px 0}
+.lede{max-width:70ch;margin:0 0 18px}.copy-url{min-height:44px;border:0;border-radius:10px;padding:10px 16px;font-weight:700;cursor:pointer;background:#16a34a;color:#fff}.copy-guide{background:#14532d;color:#dcfce7;border-radius:10px;padding:12px;line-height:1.7}.bebas.risiko{background:#7f1d1d;color:#fee2e2}.bebas{display:inline-block;background:#14532d;color:#dcfce7;border-radius:999px;padding:4px 12px;font-weight:700;font-size:.9rem;margin:4px 0}
 .filters{position:sticky;top:0;z-index:30;background:var(--bg);padding:10px 0 8px;border-bottom:2px solid var(--soft)}
 .frow{display:grid;grid-template-columns:1fr;gap:8px}@media(min-width:760px){.frow{grid-template-columns:2fr 1fr 1fr}}
 .search,select{width:100%;min-height:48px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;padding:9px 12px}
@@ -567,9 +567,12 @@ function matchTab(d){
 var BEBAS={'Google Flow':'reset harian · ±40 dtk/hari','Dreamina by CapCut':'reset harian · 225 kredit/hari','GenPixy':'reset harian · 3 video/hari','1min.AI':'reset harian · 15.000 kredit/hari','Adobe Firefly':'reset harian · 1 video/hari','Google Vids':'promo s.d. 31 Jan 2027 · 25 video','Vidnoz AI':'reset harian · 30 kredit/hari','Stork.AI':'reset harian · 1 video/hari','APOB AI':'reset harian · 80 kredit/hari','Muse2Video':'reset harian · ±8 dtk/hari','Sesshu':'check-in harian · 6-12 kredit/hari','Genjutsu AI':'check-in harian','BasedLabs':'reset harian','Raphael AI':'reset harian · s.d. 10 video/hari','TensorArt':'reset harian · ±50 kredit/hari','MyEdit (CyberLink)':'reset harian · 3 kredit/hari','Colossyan':'reset bulanan · 20 menit/bulan','Seedance Studio':'reset bulanan · 160 kredit/bulan'};
 var RISIKO={'PixVerse':1,'Pika':1,'Runway':1,'Higgsfield':1,'Leonardo':1,'Carat':1,'OpenArt':1,'Artlist AI':1,'HeyGen':1,'Fliki':1,'InVideo AI':1,'RunningHub':1,'Flick':1,'Civitai':1,'NightCafe':1,'ImageVideoAI':1,'Image to Video AI':1,'ElevenLabs':1};
 function bebasBadge(d){if(RISIKO[d.name])return '<p class="bebas risiko">⚠️ Multi-akun dilarang di sini · akun bisa ditangguhkan</p>';var b=BEBAS[d.name];return b?'<p class="bebas">📱 Cocok Bebas Login · '+b+'</p>':'';}
+
+function copyUrlBtn(d){if(!BEBAS[d.name]||RISIKO[d.name])return '';var u=d.site||'';try{if(!u)u=new URL(d.src).origin;}catch(e){}return '<p><button type="button" class="copy-url" data-url="'+u+'">📋 Salin URL buat Bebas Login</button></p><p class="copy-guide" hidden>✅ URL sudah disalin.<br>1. Buka aplikasi SAJAGAT Bebas Login.<br>2. Buat profil baru, atau pilih profilmu.<br>3. Di bagian <b>URL custom</b>, tempel URL yang tadi disalin.<br>4. Buka, lalu login pakai email sendiri.</p>';}
+document.addEventListener('click',function(e){var b=e.target.closest?e.target.closest('.copy-url'):null;if(!b)return;var u=b.getAttribute('data-url');function show(){var g=b.parentElement.nextElementSibling;if(g)g.hidden=false;b.textContent='✅ Tersalin';}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(show,show);}else{var t=document.createElement('textarea');t.value=u;document.body.appendChild(t);t.select();try{document.execCommand('copy');}catch(x){}t.remove();show();}});
 function cardHTML(d){
  return '<article class="card"><div class="card-top"><div class="rank">'+d.rank+'</div><div><h3>'+d.name+'</h3><p class="kind">'+d.kind+' · Kategori '+d.cat+'</p></div></div>'
- +'<p class="seconds">'+d.seconds+'</p>'+bebasBadge(d)+'<p class="free">'+d.free+'</p>'
+ +'<p class="seconds">'+d.seconds+'</p>'+bebasBadge(d)+copyUrlBtn(d)+'<p class="free">'+d.free+'</p>'
  +((d.site||d.src)?'<p class="open"><a href="'+(d.site||new URL(d.src).origin)+'" target="_blank" rel="noopener noreferrer">Buka '+d.name+' \u2197</a></p>':'')
  +'<details><summary>Detail: watermark, komersial, kartu</summary>'
  +'<dl class="facts"><div><dt>Watermark</dt><dd class="dd-'+d.wmClass+'">'+d.wm+'</dd></div>'
