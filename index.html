@@ -692,4 +692,24 @@ if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.fo
 function applyHash(){var m=(location.hash||'').replace('#','');if(m==='zip-beatcut')m='apk-beatcut';if(m==='zip-bebaslogin')m='apk-bebaslogin';if(!m)return;var t=m.split('-')[0];var valid=['all','bebas','konek','zip','apk','gen','avatar','editor','local','nowm','comm','nocard','gambar','dewasa'];if(valid.indexOf(t)<0)return;document.querySelectorAll('.tab').forEach(function(x){x.setAttribute('aria-selected',x.getAttribute('data-tab')===t?'true':'false')});tab=t;visible=PAGE;render();var el=document.getElementById(m==='zip'?'zipPanel':(m==='apk'?'apkPanel':(m==='dewasa'?'dewasaPanel':m)));if(el){setTimeout(function(){el.scrollIntoView({behavior:'smooth',block:'start'});el.style.outline='3px solid #ffb347';setTimeout(function(){el.style.outline=''},2600)},150);}}
 window.addEventListener('hashchange',applyHash);
 render();applyHash();
-</script></body></html>
+</script>
+<!-- Mode Mudah v2: isi sedikit -->
+<style>
+.mudah-ringkas{display:none}
+html.sajagat-mudah .mudah-ringkas{display:block;background:#111;color:#fff;padding:18px;border:3px solid #ffd54d;border-radius:16px;margin:14px}
+html.sajagat-mudah .mudah-ringkas h2{margin:0 0 8px}
+html.sajagat-mudah .lede,html.sajagat-mudah .dateline,html.sajagat-mudah .tag,html.sajagat-mudah .kind,html.sajagat-mudah .free,html.sajagat-mudah .hero,html.sajagat-mudah #q,html.sajagat-mudah #sort,html.sajagat-mudah #cat,html.sajagat-mudah #count,html.sajagat-mudah .chips,html.sajagat-mudah .badge,html.sajagat-mudah details .facts,html.sajagat-mudah .note,html.sajagat-mudah .src{display:none!important}
+html.sajagat-mudah .card.mudah-sembunyi{display:none!important}
+html.sajagat-mudah .mudah-lihat-semua{display:none;width:calc(100% - 28px);margin:14px;min-height:64px;font-size:24px;font-weight:800;background:#ffd54d;color:#000;border-radius:14px}
+html.sajagat-mudah .mudah-lihat-semua.tampil{display:block}
+</style>
+<div class="mudah-ringkas"><h2>Bikin video gratis</h2><p>Pilih satu di bawah.</p><p>Tap tombolnya. Ikuti petunjuknya.</p><p>Semua gratis. Tidak perlu kartu.</p></div>
+<button type="button" class="mudah-lihat-semua">Lihat semua</button>
+<script>
+(function(){var r=document.querySelector('.mudah-ringkas'),mb=document.querySelector('.sajagat-modebar');if(r&&mb)mb.after(r);function batasi(){var mudah=document.documentElement.classList.contains('sajagat-mudah');var cards=document.querySelectorAll('#grid .card');cards.forEach(function(c,i){c.classList.toggle('mudah-sembunyi',mudah&&i>=6);});var b=document.querySelector('.mudah-lihat-semua');if(b)b.classList.toggle('tampil',mudah&&cards.length>6);if(mudah)document.querySelectorAll('details').forEach(function(x){x.removeAttribute('open');});}
+var b=document.querySelector('.mudah-lihat-semua');if(b)b.addEventListener('click',function(){document.querySelectorAll('.card.mudah-sembunyi').forEach(function(c){c.classList.remove('mudah-sembunyi');});b.classList.remove('tampil');});
+document.querySelectorAll('[data-sajagat-mode]').forEach(function(x){x.addEventListener('click',function(){setTimeout(batasi,50);});});
+new MutationObserver(function(){if(document.documentElement.classList.contains('sajagat-mudah'))batasi();}).observe(document.getElementById('grid')||document.body,{childList:true});
+setTimeout(batasi,300);})();
+</script>
+</body></html>
