@@ -33,12 +33,10 @@ footer{margin-top:40px;border-top:2px solid var(--soft);padding-top:16px;color:v
 .src-list{columns:1;padding-left:1.15em}@media(min-width:760px){.src-list{columns:2}}
 .open{margin:10px 0 2px}.open a{display:inline-block;padding:8px 14px;border:1px solid var(--line,#ccc);border-radius:999px;font-weight:700;text-decoration:none}
 .zip-panel{display:none;margin-top:14px}.zip-panel.show{display:block}
-.zip-intro{background:var(--lime);color:#152219;border:2px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px}
-.zip-intro h2{margin:0 0 6px;font-size:1.3rem}.zip-intro p{margin:0}
 .zip-steps{display:grid;gap:8px;margin:12px 0}@media(min-width:760px){.zip-steps{grid-template-columns:1fr 1fr 1fr}}
 .zip-step{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px}.zip-step b{display:block;margin-bottom:2px}
-.zip-grid{display:grid;gap:12px}@media(min-width:760px){.zip-grid{grid-template-columns:1fr 1fr}}
-.zip-card{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:16px}
+.zip-grid{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}@media(min-width:760px){.zip-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.zip-card{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:16px;min-width:0;overflow-wrap:anywhere}
 .zip-card h3{margin:0;font-size:1.1rem}.zip-for{color:var(--accent);font-weight:800;margin:6px 0 2px}.zip-card p{margin:4px 0;font-size:.93rem}
 .zip-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .zip-btns a,.zip-btns button{display:inline-block;min-height:44px;padding:9px 15px;border:2px solid var(--line);border-radius:999px;font:inherit;font-weight:800;font-size:.9rem;cursor:pointer;text-decoration:none;background:var(--card);color:var(--ink)}
@@ -141,7 +139,6 @@ document.querySelectorAll('[data-sajagat-mode]').forEach(function(b){b.addEventL
 <section class="hero" id="hero" aria-label="Penjelasan kategori"></section>
 <div class="grid" id="grid"></div>
 <section class="zip-panel" id="zipPanel" aria-label="ZIP SAJAGAT">
-<div class="zip-intro"><h2>⭐ Paket ZIP SAJAGAT — gratis</h2><p>Kit siap pakai buat Muse kamu. Nggak perlu paham teknis: kasih link-nya ke Muse, biar Muse yang download &amp; pasang sendiri. <b>Animator, Pixel8, dan Stickman tidak mengurangi limit video</b> — bisa dipakai pas limit generator Muse habis atau Muse tidak bisa generate video karena pembatasan wilayah. <b>Video Creator dan Affiliate memakai generator video Muse</b>, jadi butuh kuota pembuatan video.</p></div>
 <div class="zip-steps"><div class="zip-step"><b>1️⃣ Pilih paket</b>Sesuaikan sama video yang mau dibuat.</div><div class="zip-step"><b>2️⃣ Salin perintahnya</b>Tap tombol “Salin perintah buat Muse” di kartu paketnya.</div><div class="zip-step"><b>3️⃣ Tempel ke Muse</b>Tempel di chat Muse kamu, lalu ceritakan videonya mau seperti apa. Beres 🫠</div></div>
 <div class="zip-grid">
 <article class="zip-card" id="zip-animator"><h3>🎬 SAJAGAT MUSE ANIMATOR v1.4.0</h3>
@@ -207,7 +204,6 @@ document.querySelectorAll('[data-sajagat-mode]').forEach(function(b){b.addEventL
 <p class="zip-note">Cara manual juga bisa: tap “Download ZIP”, lalu upload file ZIP-nya ke Muse dan bilang “pasang kit ini dan ikuti README di dalamnya”. Paket Animator, Pixel8, dan Stickman tidak memakai kuota generate video — penyelamat pas kena limit.</p>
 </section>
 <section class="zip-panel" id="apkPanel" aria-label="APK Android">
-<div class="zip-intro"><h2>📱 APK Android — gratis</h2><p>2 aplikasi Android buatan Sajagat Raya (BeatCut dan Bebas Login), ringan buat HP kentang, tanpa iklan — plus 1 APK Muse dari Meta buat yang Play Store-nya belum menyediakan Muse. Download APK-nya lalu pasang — kalau Android tanya izin pasang dari browser, izinkan saja.</p></div>
 <div class="zip-grid">
 <article class="zip-card" id="apk-beatcut"><h3>📱 SAJAGAT BeatCut v0.5.4</h3>
 <p><b>Jenis:</b> Aplikasi editor video Android (APK)</p><span class="zip-type">✅ 100% offline · tanpa iklan · gratis</span>
@@ -236,7 +232,6 @@ document.querySelectorAll('[data-sajagat-mode]').forEach(function(b){b.addEventL
 </div>
 </section>
 <section class="zip-panel" id="dewasaPanel" aria-label="Dewasa dan Face Swap">
-<div class="zip-intro"><h2>🔞 Generator Dewasa &amp; Face Swap — 342 platform</h2><p>Khusus 18+. Kategori ini terpisah dari ranking generator umum. Pakai hanya foto/wajah sendiri atau yang ada izinnya — jangan membuat deepfake orang lain tanpa izin. Gratisan/watermark hanya ditulis bila terverifikasi; sisanya cek di situsnya. Yang bertanda LOKAL/GPU butuh komputer sendiri.</p></div>
 <div class="zip-grid"><article class="zip-card"><h3>1. AiPronBox</h3><p><b>Jenis:</b> NSFW studio video</p><p><b>Gratisan:</b> tidak terverifikasi · <b>Watermark:</b> tidak diketahui</p><p>karakter konsisten</p><div class="zip-btns"><a class="dl" href="https://aipronbox.com" target="_blank" rel="noopener">Buka platform ↗</a></div></article>
 <article class="zip-card"><h3>2. Corny Studio</h3><p><b>Jenis:</b> NSFW studio video</p><p><b>Gratisan:</b> 50 kredit gratis · <b>Watermark:</b> tidak diketahui</p><p>klip+suara karakter konsisten</p><div class="zip-btns"><a class="dl" href="https://corny.studio" target="_blank" rel="noopener">Buka platform ↗</a></div></article>
 <article class="zip-card"><h3>3. Eros Studio</h3><p><b>Jenis:</b> NSFW studio gambar/video</p><p><b>Gratisan:</b> kredit · <b>Watermark:</b> tidak diketahui</p><p>18+</p><div class="zip-btns"><a class="dl" href="https://eros.studio" target="_blank" rel="noopener">Buka platform ↗</a></div></article>
@@ -645,9 +640,9 @@ gambar:{t:'🖼️ Gambar gratis',d:'Generator GAMBAR AI gratis — ini bukan vi
 nowm:{t:'✨ Tanpa watermark',d:'Platform yang hasil gratisnya bersih tanpa watermark menurut sumber resmi — aman buat posting dan affiliate tanpa logo platform nempel di video.',tips:'💡 Tetap labeli konten AI di TikTok ya, watermark bersih bukan berarti bebas aturan label.',m:'Video dari sini bersih. Tidak ada tulisan nama tempatnya. Enak buat posting.'},
 comm:{t:'💰 Boleh komersial',d:'Hasil gratisnya boleh dipakai buat jualan/affiliate/iklan menurut ketentuan resmi platform. Penting biar video affiliate kamu nggak kena masalah hak pakai.',tips:'💡 Klaim produk tetap harus jujur dan bisa dibuktikan, izin komersial bukan izin overclaim.',m:'Video dari sini boleh buat jualan. Tetap jujur soal barangnya ya.'},
 nocard:{t:'🆓 Tanpa kartu',d:'Bisa daftar dan pakai gratis tanpa kartu kredit/debit. Aman dari trial yang diam-diam narik saldo kalau lupa cancel.',tips:'💡 Kalau platform minta kartu buat “trial gratis”, anggap itu berbayar — yang di tab ini nggak begitu.',m:'Di sini gratis tanpa kartu bank. Daftar pakai email saja.'},
-zip:{t:'⭐ ZIP SAJAGAT',d:'Paket bantuan siap pakai buat Muse: animasi, video TikTok, affiliate, dan ide cerita. Kasih link-nya ke Muse, Muse yang pasang sendiri.',tips:'💡 Animator, Pixel8, Stickman tidak mengurangi limit video Muse.',m:'Ini paket bantuan buat Muse. Pilih satu. Salin perintahnya. Tempel ke Muse.'},
-apk:{t:'📱 APK Android',d:'Aplikasi Android gratis: BeatCut buat edit video offline, Bebas Login buat profil terpisah, dan Muse dari Meta buat yang Play Store-nya belum menyediakan Muse.',tips:'💡 Download lalu pasang. Izinkan pasang dari browser bila Android bertanya.',m:'Ini aplikasi buat HP Android. Pilih satu. Download. Pasang di HP.'},
-dewasa:{t:'🔞 Dewasa & Face Swap',d:'Platform khusus dewasa dan face swap, hanya 18+. Pakai foto sendiri atau foto orang yang sudah izin. Jangan pakai foto orang tanpa izin.',tips:'⚠️ Hati-hati, banyak yang gratisnya terbatas dan hasil gratis bisa ada watermark.',m:'Khusus orang dewasa, 18 tahun ke atas. Hati-hati pakai foto orang lain.'}
+zip:{t:'⭐ ZIP SAJAGAT',d:'7 paket ZIP SAJAGAT gratis. Paket bantuan siap pakai buat Muse: animasi, video TikTok, affiliate, dan ide cerita. Nggak perlu paham teknis: kasih link-nya ke Muse, biar Muse yang download & pasang sendiri.',tips:'💡 Animator, Pixel8, dan Stickman tidak mengurangi limit video Muse — bisa dipakai pas limit generator Muse habis atau Muse tidak bisa generate video karena pembatasan wilayah. Video Creator dan Affiliate memakai generator video Muse, jadi butuh kuota pembuatan video.',m:'Ini paket bantuan buat Muse. Pilih satu. Salin perintahnya. Tempel ke Muse.'},
+apk:{t:'📱 APK Android',d:'3 APK Android gratis — 2 aplikasi buatan Sajagat Raya (BeatCut buat edit video offline dan Bebas Login buat profil terpisah), ringan buat HP kentang, tanpa iklan, plus Muse dari Meta buat yang Play Store-nya belum menyediakan Muse. Download, pasang, beres.',tips:'💡 Izinkan pasang dari browser bila Android bertanya. ⚠️ Chrome menampilkan “File mungkin berbahaya”? Itu peringatan standar untuk semua APK di luar Play Store, bukan tanda file ini berbahaya. Tap “Tetap download” — file asli bisa diverifikasi lewat SHA-256 di kartu ini. Kalau file-nya tidak bisa dipencet di daftar Download Chrome, buka File Manager → bagian APK → tap file-nya di sana buat pasang.',m:'Ini aplikasi buat HP Android. Pilih satu. Download. Pasang di HP.'},
+dewasa:{t:'🔞 Dewasa & Face Swap',d:'342 platform dewasa & face swap, khusus 18+. Kategori ini terpisah dari ranking generator umum. Pakai hanya foto/wajah sendiri atau yang ada izinnya — jangan membuat deepfake orang lain tanpa izin.',tips:'⚠️ Gratisan/watermark hanya ditulis bila terverifikasi; sisanya cek di situsnya, hasil gratis bisa ada watermark. Yang bertanda LOKAL/GPU butuh komputer sendiri.',m:'Khusus orang dewasa, 18 tahun ke atas. Hati-hati pakai foto orang lain.'}
 };
 function render(){
  var zipMode=(tab==='zip'||tab==='apk'||tab==='dewasa');document.body.classList.toggle('panel-mode',zipMode);
@@ -656,7 +651,7 @@ function render(){
  grid.style.display=zipMode?'none':'';
  var hero=document.getElementById('hero');
  if(TABINFO[tab]){var mudahMode=document.documentElement.classList.contains('sajagat-mudah');hero.className='hero show';hero.innerHTML=mudahMode?'<h2>'+TABINFO[tab].t+'</h2><p>'+(TABINFO[tab].m||TABINFO[tab].d)+'</p>':'<h2>'+TABINFO[tab].t+'</h2><p>'+TABINFO[tab].d+'</p><p class="hero-tips">'+TABINFO[tab].tips+'</p>';}else{hero.className='hero';hero.innerHTML='';}
- if(zipMode){var panelId=tab==='zip'?'zipPanel':(tab==='apk'?'apkPanel':'dewasaPanel');var cards=document.querySelectorAll('#'+panelId+' .zip-card');var query2=q.value.trim().toLowerCase();var shown=0;cards.forEach(function(c){var ok=!query2||c.textContent.toLowerCase().indexOf(query2)>=0;c.style.display=ok?'':'none';if(ok)shown++;});count.textContent=tab==='apk'?'3 APK Android — 2 buatan SAJAGAT + Muse dari Meta. Download, pasang, beres. ⚠️ Chrome menampilkan “File mungkin berbahaya”? Itu peringatan standar untuk semua APK di luar Play Store, bukan tanda file ini berbahaya. Tap “Tetap download” — file asli bisa diverifikasi lewat SHA-256 di kartu ini. Kalau file-nya tidak bisa dipencet di daftar Download Chrome, buka File Manager → bagian APK → tap file-nya di sana buat pasang.':(tab==='zip'?'7 paket ZIP SAJAGAT gratis — pilih, salin perintahnya, tempel ke Muse.':'342 platform dewasa & face swap — khusus 18+.');if(query2)count.textContent+=' ('+shown+' cocok dengan pencarian)';document.getElementById('more').textContent='';empty.className='empty'+(shown?'':' show');return;}
+ if(zipMode){var panelId=tab==='zip'?'zipPanel':(tab==='apk'?'apkPanel':'dewasaPanel');var cards=document.querySelectorAll('#'+panelId+' .zip-card');var query2=q.value.trim().toLowerCase();var shown=0;cards.forEach(function(c){var ok=!query2||c.textContent.toLowerCase().indexOf(query2)>=0;c.style.display=ok?'':'none';if(ok)shown++;});count.textContent=tab==='apk'?'3 APK Android':(tab==='zip'?'7 paket ZIP SAJAGAT':'342 platform dewasa & face swap');if(query2)count.textContent+=' ('+shown+' cocok dengan pencarian)';document.getElementById('more').textContent='';empty.className='empty'+(shown?'':' show');return;}
  var query=q.value.trim().toLowerCase();
  if(tab==='gambar'){
    var glist=IMG.filter(function(d){return !query||(d.name+' '+d.kind+' '+d.free).toLowerCase().indexOf(query)>=0;});
