@@ -10,7 +10,7 @@
 .tag{border:1.5px solid var(--line);border-radius:999px;padding:3px 11px;font-weight:800;background:var(--card);font-size:.82rem}
 .dateline{display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:var(--muted);font-size:.85rem;margin-bottom:14px}
 h1{font-size:clamp(1.9rem,6vw,3.2rem);line-height:1.2;margin:0 0 12px;max-width:20ch}h1 .hl{background:var(--lime);color:#152219;padding:0 .18em;border-radius:6px}
-.lede{max-width:70ch;margin:0 0 18px}
+.lede{max-width:70ch;margin:0 0 18px}.bebas{display:inline-block;background:#14532d;color:#dcfce7;border-radius:999px;padding:4px 12px;font-weight:700;font-size:.9rem;margin:4px 0}
 .filters{position:sticky;top:0;z-index:30;background:var(--bg);padding:10px 0 8px;border-bottom:2px solid var(--soft)}
 .frow{display:grid;grid-template-columns:1fr;gap:8px}@media(min-width:760px){.frow{grid-template-columns:2fr 1fr 1fr}}
 .search,select{width:100%;min-height:48px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;padding:9px 12px}
@@ -563,9 +563,11 @@ function matchTab(d){
  if(tab==='nocard')return !!d.nocard;
  return true;
 }
+var BEBAS={'Google Flow':'reset harian · ±40 dtk/hari','Dreamina':'reset harian · 225 kredit/hari','Carat':'reset harian · tanpa watermark','Muse2Video':'reset harian · ±8 dtk/hari','Adobe Firefly':'reset harian · 1 video/hari','GenPixy':'reset harian · 3 video/hari','Flick':'reset harian · 100 kredit/hari','FreeVidGen':'check-in harian','Google Vids':'promo s.d. 31 Jan 2027 · 25 video'};
+function bebasBadge(d){var b=BEBAS[d.name];return b?'<p class="bebas">📱 Cocok Bebas Login · '+b+'</p>':'';}
 function cardHTML(d){
  return '<article class="card"><div class="card-top"><div class="rank">'+d.rank+'</div><div><h3>'+d.name+'</h3><p class="kind">'+d.kind+' · Kategori '+d.cat+'</p></div></div>'
- +'<p class="seconds">'+d.seconds+'</p><p class="free">'+d.free+'</p>'
+ +'<p class="seconds">'+d.seconds+'</p>'+bebasBadge(d)<p class="free">'+d.free+'</p>'
  +((d.site||d.src)?'<p class="open"><a href="'+(d.site||new URL(d.src).origin)+'" target="_blank" rel="noopener noreferrer">Buka '+d.name+' \u2197</a></p>':'')
  +'<details><summary>Detail: watermark, komersial, kartu</summary>'
  +'<dl class="facts"><div><dt>Watermark</dt><dd class="dd-'+d.wmClass+'">'+d.wm+'</dd></div>'
