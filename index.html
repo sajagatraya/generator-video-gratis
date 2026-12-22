@@ -563,12 +563,12 @@ function matchTab(d){
  if(tab==='nocard')return !!d.nocard;
  return true;
 }
-var BEBAS={'Google Flow':'reset harian · ±40 dtk/hari','Dreamina':'reset harian · 225 kredit/hari','Carat':'reset harian · tanpa watermark','Muse2Video':'reset harian · ±8 dtk/hari','Adobe Firefly':'reset harian · 1 video/hari','GenPixy':'reset harian · 3 video/hari','Flick':'reset harian · 100 kredit/hari','FreeVidGen':'check-in harian','Google Vids':'promo s.d. 31 Jan 2027 · 25 video'};
-var RISIKO={'PixVerse':1,'Pika':1,'Runway':1,'Luma':1,'Higgsfield':1,'Leonardo':1,'Carat':1,'Wan':1};
+var BEBAS={'Google Flow':'reset harian · ±40 dtk/hari','Dreamina by CapCut':'reset harian · 225 kredit/hari','Carat':'reset harian · tanpa watermark','Muse2Video':'reset harian · ±8 dtk/hari','Adobe Firefly':'reset harian · 1 video/hari','GenPixy':'reset harian · 3 video/hari','Flick':'reset harian · 100 kredit/hari','FreeVidGen':'check-in harian','Google Vids':'promo s.d. 31 Jan 2027 · 25 video'};
+var RISIKO={'PixVerse':1,'Pika':1,'Runway':1,'Luma Dream Machine':1,'Higgsfield':1,'Leonardo':1,'Carat':1,'Wan (Alibaba)':1};
 function bebasBadge(d){if(RISIKO[d.name])return '<p class="bebas risiko">⚠️ Multi-akun dilarang di sini · akun bisa ditangguhkan</p>';var b=BEBAS[d.name];return b?'<p class="bebas">📱 Cocok Bebas Login · '+b+'</p>':'';}
 function cardHTML(d){
  return '<article class="card"><div class="card-top"><div class="rank">'+d.rank+'</div><div><h3>'+d.name+'</h3><p class="kind">'+d.kind+' · Kategori '+d.cat+'</p></div></div>'
- +'<p class="seconds">'+d.seconds+'</p>'+bebasBadge(d)<p class="free">'+d.free+'</p>'
+ +'<p class="seconds">'+d.seconds+'</p>'+bebasBadge(d)+'<p class="free">'+d.free+'</p>'
  +((d.site||d.src)?'<p class="open"><a href="'+(d.site||new URL(d.src).origin)+'" target="_blank" rel="noopener noreferrer">Buka '+d.name+' \u2197</a></p>':'')
  +'<details><summary>Detail: watermark, komersial, kartu</summary>'
  +'<dl class="facts"><div><dt>Watermark</dt><dd class="dd-'+d.wmClass+'">'+d.wm+'</dd></div>'
