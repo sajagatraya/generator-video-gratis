@@ -161,8 +161,8 @@ body.panel-mode #sort,body.panel-mode #cat{display:none}body.panel-mode .frow{gr
 </div>
 <p class="zip-note">Cara manual juga bisa: tap “Download ZIP”, lalu upload file ZIP-nya ke Muse dan bilang “pasang kit ini dan ikuti README di dalamnya”. Paket Animator, Pixel8, dan Stickman tidak memakai kuota generate video — penyelamat pas kena limit.</p>
 </section>
-<section class="zip-panel" id="apkPanel" aria-label="APK Android SAJAGAT">
-<div class="zip-intro"><h2>📱 APK Android SAJAGAT — gratis</h2><p>Aplikasi Android buatan Sajagat Raya, ringan buat HP kentang, tanpa iklan. Download APK-nya lalu pasang — kalau Android tanya izin pasang dari browser, izinkan saja.</p></div>
+<section class="zip-panel" id="apkPanel" aria-label="APK Android">
+<div class="zip-intro"><h2>📱 APK Android — gratis</h2><p>2 aplikasi Android buatan Sajagat Raya (BeatCut dan Bebas Login), ringan buat HP kentang, tanpa iklan — plus 1 APK Muse dari Meta buat yang Play Store-nya belum menyediakan Muse. Download APK-nya lalu pasang — kalau Android tanya izin pasang dari browser, izinkan saja.</p></div>
 <div class="zip-grid">
 <article class="zip-card" id="apk-beatcut"><h3>📱 SAJAGAT BeatCut v0.5.4</h3>
 <p><b>Jenis:</b> Aplikasi editor video Android (APK)</p><span class="zip-type">✅ 100% offline · tanpa iklan · gratis</span>
@@ -180,6 +180,14 @@ body.panel-mode #sort,body.panel-mode #cat{display:none}body.panel-mode .frow{gr
 <ol class="zip-facts"><li>Download file APK dari link di atas</li><li>Tap file-nya buat pasang (izinkan “pasang aplikasi dari browser” bila Android minta)</li><li>Buka SAJAGAT Bebas Login, buat profil terpisah buat tiap akun</li><li>Login akun generator gratisan kamu di tiap profil, pakai jatah gratisnya bergantian</li></ol>
 <p><b>Verifikasi file asli (SHA-256):</b><br><code style="word-break:break-all">59436b27a879c4a5be3acdc1d5e823834a86da49cce5d5c78f219b8f77b70429</code></p>
 <div class="zip-btns"><a class="dl" href="https://sajagatraya.github.io/generator-video-gratis/downloads/SAJAGAT-BebasLogin-2.3-Production.apk">⬇ Download APK</a></div></article>
+<article class="zip-card" id="apk-muse"><h3>🤖 Muse dari Meta v21.0.0.16.138</h3>
+<p><b>Jenis:</b> Aplikasi Android resmi Muse dari Meta (APK)</p><span class="zip-type">✅ Gratis · ±63 MB · bukan buatan SAJAGAT</span>
+<p><b>Fungsi:</b> Aplikasi Muse buat yang Play Store-nya belum menyediakan Muse di negaranya. Kalau Muse sudah ada di Play Store negaramu, lebih baik pasang dari Play Store saja. File APK versi ini diambil dari APKPure, bukan buatan SAJAGAT.</p>
+<p><b>⬇️ Download di sini:</b><br><a href="https://sajagatraya.github.io/generator-video-gratis/downloads/Muse-from-Meta-21.0.0.16.138.apk">https://sajagatraya.github.io/generator-video-gratis/downloads/Muse-from-Meta-21.0.0.16.138.apk</a></p>
+<p><b>Cara pakai:</b></p>
+<ol class="zip-facts"><li>Download file APK dari link di atas</li><li>Tap file-nya buat pasang (izinkan “pasang aplikasi dari browser” bila Android minta)</li><li>Nyalakan VPN negara resmi Muse dulu sebelum login — paling direkomendasikan Jepang</li><li>Login pakai email kamu sendiri. Jangan pernah kirim kode OTP ke siapa pun</li><li>Belum punya akun? Baca cara bikin akun Muse dari nol di <a href="https://sajagatraya.github.io/panduan/">Panduan SAJAGAT</a></li></ol>
+<p><b>Verifikasi file asli (SHA-256):</b><br><code style="word-break:break-all">8505111fdef94f47a3cb666d0aa1887a6874ce89477a8a6adebc3ab1cc095a42</code></p>
+<div class="zip-btns"><a class="dl" href="https://sajagatraya.github.io/generator-video-gratis/downloads/Muse-from-Meta-21.0.0.16.138.apk">⬇ Download APK</a></div></article>
 </div>
 </section>
 <section class="zip-panel" id="dewasaPanel" aria-label="Dewasa dan Face Swap">
@@ -585,7 +593,7 @@ function render(){
  grid.style.display=zipMode?'none':'';
  var hero=document.getElementById('hero');
  if(!zipMode&&TABINFO[tab]){hero.className='hero show';hero.innerHTML='<h2>'+TABINFO[tab].t+'</h2><p>'+TABINFO[tab].d+'</p><p class="hero-tips">'+TABINFO[tab].tips+'</p>';}else{hero.className='hero';hero.innerHTML='';}
- if(zipMode){var panelId=tab==='zip'?'zipPanel':(tab==='apk'?'apkPanel':'dewasaPanel');var cards=document.querySelectorAll('#'+panelId+' .zip-card');var query2=q.value.trim().toLowerCase();var shown=0;cards.forEach(function(c){var ok=!query2||c.textContent.toLowerCase().indexOf(query2)>=0;c.style.display=ok?'':'none';if(ok)shown++;});count.textContent=tab==='apk'?'2 APK Android SAJAGAT — download, pasang, beres. ⚠️ Chrome menampilkan “File mungkin berbahaya”? Itu peringatan standar untuk semua APK di luar Play Store, bukan tanda file ini berbahaya. Tap “Tetap download” — file asli bisa diverifikasi lewat SHA-256 di kartu ini. Kalau file-nya tidak bisa dipencet di daftar Download Chrome, buka File Manager → bagian APK → tap file-nya di sana buat pasang.':(tab==='zip'?'7 paket ZIP SAJAGAT gratis — pilih, salin perintahnya, tempel ke Muse.':'342 platform dewasa & face swap — khusus 18+.');if(query2)count.textContent+=' ('+shown+' cocok dengan pencarian)';document.getElementById('more').textContent='';empty.className='empty'+(shown?'':' show');return;}
+ if(zipMode){var panelId=tab==='zip'?'zipPanel':(tab==='apk'?'apkPanel':'dewasaPanel');var cards=document.querySelectorAll('#'+panelId+' .zip-card');var query2=q.value.trim().toLowerCase();var shown=0;cards.forEach(function(c){var ok=!query2||c.textContent.toLowerCase().indexOf(query2)>=0;c.style.display=ok?'':'none';if(ok)shown++;});count.textContent=tab==='apk'?'3 APK Android — 2 buatan SAJAGAT + Muse dari Meta. Download, pasang, beres. ⚠️ Chrome menampilkan “File mungkin berbahaya”? Itu peringatan standar untuk semua APK di luar Play Store, bukan tanda file ini berbahaya. Tap “Tetap download” — file asli bisa diverifikasi lewat SHA-256 di kartu ini. Kalau file-nya tidak bisa dipencet di daftar Download Chrome, buka File Manager → bagian APK → tap file-nya di sana buat pasang.':(tab==='zip'?'7 paket ZIP SAJAGAT gratis — pilih, salin perintahnya, tempel ke Muse.':'342 platform dewasa & face swap — khusus 18+.');if(query2)count.textContent+=' ('+shown+' cocok dengan pencarian)';document.getElementById('more').textContent='';empty.className='empty'+(shown?'':' show');return;}
  var query=q.value.trim().toLowerCase();
  if(tab==='gambar'){
    var glist=IMG.filter(function(d){return !query||(d.name+' '+d.kind+' '+d.free).toLowerCase().indexOf(query)>=0;});
