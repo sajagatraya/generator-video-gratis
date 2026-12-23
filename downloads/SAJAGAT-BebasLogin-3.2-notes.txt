@@ -1,0 +1,2 @@
+- Sync ke desktop: kirim ulang otomatis bagian yang hilang sampai desktop menyatakan lengkap
+- Tampilan mewah 3D + tombol TEMA MEWAH (11 tema + Klasik)
