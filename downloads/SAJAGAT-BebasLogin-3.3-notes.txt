@@ -1,0 +1,2 @@
+- Sync dua arah: tombol SYNC DARI DESKTOP menerima profile desktop lewat scan QR
+- Profile yang sudah login di HP tidak dihapus, tidak ter-log out
