@@ -1,7 +1,9 @@
 # Generator Video AI Gratisan — SAJAGAT-RAYA
 
-Daftar 103 platform generator video AI yang punya gratisan, disisir dari sumber resmi tiap platform pada 18 Desember 2026: kredit gratis, detik gratis, watermark, hak komersial, perlu kartu atau tidak, dan link sumber resmi. Termasuk Google Flow (50 kredit/hari), Dream Render dari Meta, Dreamina by CapCut, Meta AI/Vibes, Google Vids, Luma, Vidu, Krea, Canva, InVideo, Fliki, dan lainnya, hasil riset bawah karpet: editor gratis (Clipchamp, Adobe Express, Renderforest), avatar (Tavus, Akool, DeepBrain), generator tambahan (Morph, Jimeng/Seedance, NotebookLM), serta 20 model/tool open-source gratis lokal (ComfyUI, Wan open, LTX-Video, CogVideoX, FramePack, MuseTalk, LatentSync, dll) lengkap dengan lisensi komersialnya.
+Daftar **479 platform generator video AI umum** yang punya gratisan, ditambah **355 platform** di tab Dewasa & Face Swap (18+, hanya wajah sendiri atau yang ada izinnya) — total **834 platform disisir** dari sumber resmi tiap platform, diperbarui 24 Desember 2026. Ada juga tab terpisah berisi **15 generator gambar gratis**, tab 📱 Bebas Login (**125 platform** yang jatahnya reset), tab 🔌 Konek Muse (**180 platform** ber-API/MCP/CLI), tab ⭐ ZIP SAJAGAT, dan tab 📱 APK.
 
-Kesimpulan jujur: tidak ada yang mendekati benchmark Muse ±500 detik/hari. Yang paling masuk akal: Google Flow, Dreamina, dan Dream Render buat video produk.
+Tiap kartu dilabel jujur: jatah gratis (detik/kredit, harian/bulanan/sekali), watermark, boleh komersial atau tidak, perlu kartu atau tidak, dan link sumber resmi. Sortir: jatah gratis nyata per hari paling utama, lalu tanpa watermark, boleh komersial, tanpa kartu, gampang di HP. Peringkat 1 Google Flow, 2 Carat, 3 Upsampler.
 
-Buka `index.html` untuk melihat halamannya, atau kunjungi https://pribadimartabak2-dev.github.io/generator-video-gratis/ — ada filter sticky di atas, tab kategori, drop-down sortir & kategori, pencarian, dan detail tiap kartu yang bisa dibuka.
+Muse bukan pembuat video — limit video Muse cuma 120 detik/minggu, Muse lebih bagus buat pendamping kerja, usaha, dan urusan sehari-hari. Yang cuma butuh video, pakai generator khusus di daftar ini.
+
+Buka halamannya: https://sajagatraya.github.io/generator-video-gratis/
