@@ -1,0 +1,4 @@
+- Tombol sync masuk tirai 📡 SYNC, ketuk untuk membuka — tampilan tidak menumpuk
+- Tambah profile, folder, pengaturan, cek update tetap di depan
+- Cek update otomatis sekali saat dibuka
+- Profile baru dari PC diberi ujung (PC)

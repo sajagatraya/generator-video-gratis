@@ -1,0 +1,3 @@
+- Cek update otomatis sekali saat dibuka, diam bila tidak ada versi baru
+- Profile baru dari HP diberi ujung (HP), nama kembar tidak saling menimpa
+- Sync dua arah lewat scan QR, login tidak ter-log out
