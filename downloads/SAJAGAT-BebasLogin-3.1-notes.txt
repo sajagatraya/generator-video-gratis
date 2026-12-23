@@ -1,0 +1,5 @@
+- Tampilan baru mewah 3D berwarna, satu bahasa visual dengan desktop
+- Tombol TEMA MEWAH di bawah judul: 11 tema + Klasik (tampilan lama)
+- Peringatan hijau/merah profile Muse tetap di semua tema
+- Sync langsung ke desktop cukup scan QR, bar loading nyata 0-100%
+- Update native diperbaiki + cadangan unduhan notifikasi
