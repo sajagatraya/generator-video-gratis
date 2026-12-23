@@ -1,6 +1,6 @@
 # Generator Video AI Gratisan — SAJAGAT-RAYA
 
-Daftar **479 platform generator video AI umum** yang punya gratisan, ditambah **355 platform** di tab Dewasa & Face Swap (18+, hanya wajah sendiri atau yang ada izinnya) — total **834 platform disisir** dari sumber resmi tiap platform, diperbarui 24 Desember 2026. Ada juga tab terpisah berisi **15 generator gambar gratis**, tab 📱 Bebas Login (**125 platform** yang jatahnya reset), tab 🔌 Konek Muse (**180 platform** ber-API/MCP/CLI), tab ⭐ ZIP SAJAGAT, dan tab 📱 APK.
+Daftar **481 platform generator video AI umum** yang punya gratisan, ditambah **355 platform** di tab Dewasa & Face Swap (18+, hanya wajah sendiri atau yang ada izinnya) — total **836 platform disisir** dari sumber resmi tiap platform, diperbarui 24 Desember 2026. Ada juga tab terpisah berisi **15 generator gambar gratis**, tab 📱 Bebas Login (**125 platform** yang jatahnya reset), tab 🔌 Konek Muse (**180 platform** ber-API/MCP/CLI), tab 💰 Cocok Affiliate (**32 platform** login mudah + referensi karakter/produk, 8 mencapai patokan 50 detik gratis), tab ⭐ ZIP SAJAGAT, dan tab 📱 APK.
 
 Tiap kartu dilabel jujur: jatah gratis (detik/kredit, harian/bulanan/sekali), watermark, boleh komersial atau tidak, perlu kartu atau tidak, dan link sumber resmi. Sortir: jatah gratis nyata per hari paling utama, lalu tanpa watermark, boleh komersial, tanpa kartu, gampang di HP. Peringkat 1 Google Flow, 2 Carat, 3 Upsampler.
 
