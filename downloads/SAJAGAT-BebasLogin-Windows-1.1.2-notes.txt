@@ -1,0 +1,4 @@
+- Sync langsung ke desktop sekarang cukup scan QR di layar desktop, tanpa ketik kode
+- Negara resmi Muse diperluas mengikuti daftar resmi terbaru
+- Login Google tidak lagi ditolak "browser or app may not be secure"
+- Update diri sendiri dari dalam aplikasi
