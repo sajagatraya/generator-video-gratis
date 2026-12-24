@@ -1,0 +1,13 @@
+SAJAGAT BEBAS LOGIN Android 4.6
+
+Perbaikan label IP mengikuti VPN:
+- Membuka aplikasi sekarang memeriksa IP ulang, label negara
+  mengikuti IP sekarang (pindah VPN Singapore -> Japan labelnya
+  ikut Japan).
+- Hasil lama yang basi tidak ditampilkan sebagai IP sekarang;
+  selama belum terverifikasi tampil memeriksa ulang.
+- Dialog VPN tidak lagi salah menyebut negara resmi sebagai
+  bukan resmi; vonis basi diperiksa ulang dulu.
+
+Cara update: pasang APK baru menimpa yang lama, profile, login,
+dan prompt tidak hilang.
