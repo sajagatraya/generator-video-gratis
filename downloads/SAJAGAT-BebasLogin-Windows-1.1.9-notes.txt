@@ -1,0 +1,12 @@
+SAJAGAT BEBAS LOGIN Windows 1.1.9
+
+Fitur baru:
+- Tab PROFILE dan tab PROMPT di sidebar. Tab Prompt: folder dan
+  kumpulan prompt seperti profile — cari, rename, edit, hapus,
+  penghitung karakter, klik prompt jadi form dengan tombol COPY
+  siap tempel dan tombol EDIT.
+- Bookmark: tombol BOOKMARK untuk menyimpan alamat favorit;
+  bookmark bisa dipilih jadi halaman awal saat membuat profile.
+
+Cara update: ganti exe lama dengan yang baru, profile dan login
+tidak hilang.
