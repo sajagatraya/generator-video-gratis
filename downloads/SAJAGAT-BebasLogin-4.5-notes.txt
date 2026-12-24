@@ -1,0 +1,12 @@
+SAJAGAT BEBAS LOGIN Android 4.5
+
+Perbaikan:
+- Dialog VPN tidak lagi salah menyebut negara resmi Muse
+  (mis. Japan) sebagai bukan negara resmi saat hasil pemeriksaan
+  IP sudah basi. Sekarang IP diperiksa ulang dulu: hijau profile
+  langsung terbuka, merah baru dialog VPN, gagal periksa tampil
+  jujur sebagai belum terverifikasi dengan tombol Periksa Lagi.
+- Gerbang muse.ai tetap kill switch langsung, khusus Muse saja.
+
+Cara update: pasang APK baru menimpa yang lama, profile, login,
+dan prompt tidak hilang.
