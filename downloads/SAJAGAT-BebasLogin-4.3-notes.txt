@@ -1,0 +1,10 @@
+SAJAGAT BEBAS LOGIN Android 4.3
+
+Perbaikan gerbang IP muse.ai:
+- muse.ai hanya dimuat bila IP terverifikasi segar dari negara
+  resmi Muse. Belum tahu, basi, gagal periksa, atau bukan negara
+  resmi = ditahan/ditutup, termasuk navigasi dalam sesi, popup,
+  tombol kembali, dan pemeriksaan yang gagal di tengah sesi.
+
+Cara update: pasang APK baru menimpa yang lama, profile, login,
+dan prompt tidak hilang.
