@@ -1,0 +1,13 @@
+SAJAGAT BEBAS LOGIN Android 3.7
+
+Perbaikan:
+- Hapus profile sekarang benar-benar berhasil. Sebelumnya penghapusan
+  ditolak mesin browser dan profile tetap ada di daftar.
+- Tombol hapus (tong sampah) sekarang kelihatan langsung di tiap
+  profile, tidak perlu membuka menu titik tiga.
+- Klik lama di mana pun pada kartu profile membuka menu profile
+  (buka, ganti nama, pindah folder, halaman awal, limit hari,
+  user-agent, hapus).
+
+Cara update: pasang APK baru menimpa yang lama, profile dan login
+tidak hilang.
