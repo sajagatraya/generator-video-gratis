@@ -1,0 +1,17 @@
+SAJAGAT BEBAS LOGIN Android 4.2
+
+Fitur baru:
+- Tab PROFILE dan tab PROMPT. Tab Prompt: folder dan kumpulan
+  prompt seperti profile — cari, rename, edit, hapus, pindah
+  folder, penghitung karakter, ketuk prompt jadi form dengan
+  tombol COPY siap tempel dan tombol EDIT.
+- Sync prompt terpisah di tab Prompt: EXPORT PROMPT dan
+  IMPORT PROMPT (file .sblprompt, digabung, tidak menghapus).
+  Terpisah dari sync profile.
+- Di halaman browsing ada tombol PROMPT di sebelah kiri tombol
+  DAFTAR. Sesi browsing tidak ditutup.
+- Tombol dirapikan: tombol web Sajagat kecil di samping tombol
+  tema, baris tombol dipadatkan untuk layar pendek.
+
+Cara update: pasang APK baru menimpa yang lama, profile, login,
+dan prompt tidak hilang.

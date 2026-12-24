@@ -1,0 +1,9 @@
+SAJAGAT BEBAS LOGIN Windows 1.2.1
+
+- Sync prompt terpisah di tab Prompt: EXPORT PROMPT dan
+  IMPORT PROMPT (file .sblprompt, digabung, tidak menghapus).
+  File yang sama bisa di-import di Android, dan sebaliknya.
+- Tab PROFILE dan PROMPT, bookmark, tombol halaman Sajagat Raya.
+
+Cara update: ganti exe lama dengan yang baru, profile dan login
+tidak hilang.
