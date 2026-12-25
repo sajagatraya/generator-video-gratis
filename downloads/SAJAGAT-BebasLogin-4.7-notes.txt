@@ -1,0 +1,11 @@
+SAJAGAT BEBAS LOGIN Android 4.7
+
+Perbaikan cek update:
+- Cek update sekarang membaca manifest versi kecil di halaman
+  downloads yang sama, tidak bergantung API GitHub yang gampang
+  kena batas request saat memakai VPN/IP bersama.
+- Pesan gagal menyebut sebab sebenarnya (kode HTTP, batas
+  request, atau timeout), bukan pesan umum.
+
+Cara update: pasang APK baru menimpa yang lama, profile, login,
+dan prompt tidak hilang.
