@@ -1,0 +1,10 @@
+SAJAGAT BEBAS LOGIN Android 5.1
+
+Perbaikan header dan tampilan:
+- Tinggi header sekarang tetap, tidak membengkak menutup layar
+  di HP dengan font/display besar atau layar sempit.
+- Viewport selalu aktif, halaman muse.ai tidak rusak separuh.
+- UA profile tidak diubah, tetap persis pilihan pengguna.
+
+Cara update: pasang APK baru menimpa yang lama, profile, login,
+dan prompt tidak hilang.
