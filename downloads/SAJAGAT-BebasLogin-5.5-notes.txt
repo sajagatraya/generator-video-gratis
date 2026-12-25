@@ -1,0 +1,13 @@
+SAJAGAT BEBAS LOGIN Android 5.5
+
+Sync/export pilihan profile:
+- Saat Export Sync atau Sync ke Desktop, muncul daftar
+  checkbox folder dan profile.
+- Checkbox folder memilih semua profile di folder itu.
+- Checkbox profile memilih satu-satu.
+- Bawaan semua terpilih: sync keseluruhan seperti biasa
+  tetap bisa, tinggal ketuk LANJUT.
+- Ada tombol PILIH SEMUA dan KOSONGKAN, hitungan terpilih
+  selalu terlihat.
+
+Cara update: pasang APK baru menimpa yang lama, data aman.
