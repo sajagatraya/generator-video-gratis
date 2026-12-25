@@ -1,0 +1,11 @@
+SAJAGAT BEBAS LOGIN Windows 1.2.4
+
+Perbaikan gerbang IP muse.ai:
+- Navigasi ke muse.ai di dalam sesi sekarang digerbang per
+  navigasi di backend: hanya vonis IP segar dari negara resmi
+  Muse yang meloloskan. Belum tahu, basi, gagal periksa, atau
+  bukan negara resmi = ditolak, tidak menunggu watchdog.
+- Popup ke muse.ai digerbang sama.
+
+Cara update: ganti exe lama dengan yang baru, profile dan login
+tidak hilang.

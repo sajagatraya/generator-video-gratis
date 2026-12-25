@@ -1,0 +1,10 @@
+SAJAGAT BEBAS LOGIN Android 4.8
+
+Perbaikan kontras teks:
+- Baris jumlah profile/folder sekarang terbaca jelas di tema
+  terang maupun gelap (kontras 7,58:1 / 12,02:1, sebelumnya
+  1,48:1 di latar putih).
+- Teks panduan kosong dipasangkan dengan tema yang sama.
+
+Cara update: pasang APK baru menimpa yang lama, profile, login,
+dan prompt tidak hilang.
