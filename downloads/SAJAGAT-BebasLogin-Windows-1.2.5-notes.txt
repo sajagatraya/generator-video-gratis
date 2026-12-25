@@ -1,0 +1,9 @@
+SAJAGAT BEBAS LOGIN Windows 1.2.5
+
+- Halaman tetap hidup saat window tertutup window lain atau
+  diminimize: generate video lama tidak putus koneksi, tidak
+  perlu fokus window terus.
+- Anti-throttling latar belakang Chromium diaktifkan.
+
+Cara update: ganti exe lama dengan yang baru, data profile
+di samping exe tidak hilang.
