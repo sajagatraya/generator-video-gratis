@@ -1,0 +1,12 @@
+SAJAGAT BEBAS LOGIN Android 5.4
+
+UI/UX tab PROMPT:
+- Nama dan isi prompt terbaca di tema terang dan gelap
+  (warna teks berpasangan per tema, kontras >= 4,5:1).
+- Tombol jelas berlabel EDIT dan HAPUS, bukan ikon saja.
+- Baris prompt rapi satu baris, ada cuplikan isi.
+
+Termasuk 5.3: pengelolaan bookmark manual tambah/hapus,
+bookmark muncul di daftar Halaman awal profile baru.
+
+Cara update: pasang APK baru menimpa yang lama, data aman.
