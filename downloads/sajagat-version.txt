@@ -1,1 +1,1 @@
-android_version=5.1
+android_version=5.2

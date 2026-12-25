@@ -1,0 +1,15 @@
+SAJAGAT BEBAS LOGIN Android 5.2
+
+Fitur bookmark:
+- Tombol ★ BOOKMARK di bar bawah saat browsing menyimpan
+  halaman yang sedang dibuka.
+- URL bookmark tersimpan muncul di daftar Halaman awal saat
+  membuat profile baru (dan edit profile), bisa dipilih
+  langsung tanpa ketik ulang.
+- Pilihan bawaan Muse/Flow/Google dan Custom tetap ada.
+
+Tetap dari 5.1: header tinggi tetap, viewport selalu aktif,
+UA profile tidak diubah.
+
+Cara update: pasang APK baru menimpa yang lama, profile, login,
+prompt, dan bookmark tidak hilang.
