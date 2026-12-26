@@ -1,7 +1,5 @@
-SAJAGAT KAMAR AKUN Windows 1.3.5
-
-- Tombol Selesai di Pengaturan menyimpan semua pengaturan termasuk proxy, baru menutup dialog.
-- Kalau simpan gagal, dialog tetap terbuka dan muncul pesan gagal.
-- Ganti Tema dari Pengaturan juga menyimpan dulu sebelum pindah.
-
-Cara pakai: tutup aplikasi lama, ganti exe dengan file ini di folder yang sama. Profile & login tidak hilang.
+SAJAGAT KAMAR AKUN Windows 1.3.5 (tetap 1.3.5)
+- Prompt bulk CENTANG
+- Selesai menyimpan semua pengaturan termasuk proxy
+- Proxy SOCKS5/HTTP lewat forwarder lokal seperti Nord
+SHA256 40fb5c43f4f6ce953c9e8db29d1509a078bb5ff4e2c0a6a86a04bfc4d384640c
