@@ -1,0 +1,8 @@
+SAJAGAT KAMAR AKUN Android 6.8
+
+Perbaikan halaman putih profile proxy: header ungu
++ [PROXY] tidak lagi ditimpa warna hijau, pesan
+penahan tampil di depan, dan setelah proxy terbukti
+halaman dimuat ulang dari alamat profile.
+
+Cara update: pasang menimpa versi lama, data aman.
