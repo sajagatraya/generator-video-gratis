@@ -1,0 +1,4 @@
+SAJAGAT KAMAR AKUN 8.0 (Android)
+- Perbaikan penting: aplikasi di-minimize sebentar (misalnya ambil OTP) tidak lagi memuat ulang halaman. Halaman, isi form, dan OTP yang belum terkirim tetap utuh.
+- Pindah profile / pindah aplikasi tidak memuat ulang halaman sembarangan; sesi tetap hidup dan kembali ke halaman apa adanya.
+- Update dari 7.9 untuk semua pengguna; profile dan login tetap, jangan uninstall.
