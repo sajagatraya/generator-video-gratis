@@ -1,0 +1,10 @@
+SAJAGAT BEBAS LOGIN Android 5.6
+
+- Nama profile di halaman browsing dirapikan: sekarang di
+  paling atas, di atas baris input address, satu baris
+  horizontal penuh. Tidak lagi terjepit tombol sampai
+  meledak vertikal ke bawah.
+- Tombol PINDAH/TUTUP SESI/PROMPT/DAFTAR tetap di barisnya
+  sendiri di bawah address.
+
+Cara update: pasang APK baru menimpa yang lama, data aman.
