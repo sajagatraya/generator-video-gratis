@@ -1,0 +1,8 @@
+SAJAGAT KAMAR AKUN Android 7.0
+
+Halaman tertahan sekarang ada tombol besar
+"Muat halaman" plus penjelasan sederhana.
+Tombol hanya memuat lewat proxy terverifikasi,
+IP asli tidak bocor.
+
+Cara update: pasang menimpa versi lama, data aman.
