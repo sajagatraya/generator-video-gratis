@@ -1,0 +1,7 @@
+SAJAGAT KAMAR AKUN Android 7.9 Production
+
+- Klik profile proxy: overlay memeriksa, halaman terbuka sendiri.
+- Overlay minggir begitu halaman mulai jalan.
+- Tombol rumah langsung jalan.
+
+Update menimpa versi lama, profile/login utuh. Jangan uninstall.
