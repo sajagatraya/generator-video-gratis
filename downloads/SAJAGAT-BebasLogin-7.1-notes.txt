@@ -1,0 +1,8 @@
+SAJAGAT KAMAR AKUN Android 7.1
+
+Verdict IP dipisah per mode koneksi: profile proxy
+hanya hasil cek lewat proxy, profile tanpa proxy
+hanya IP asli. Ganti mode = cache verdict lama
+dibuang, tidak mewarisi negara profile lain.
+
+Cara update: pasang menimpa versi lama, data aman.
