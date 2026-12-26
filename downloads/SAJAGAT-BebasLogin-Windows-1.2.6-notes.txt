@@ -1,0 +1,10 @@
+SAJAGAT BEBAS LOGIN Windows 1.2.6
+
+Fungsi proxy:
+- Pengaturan proxy di icon Gear, disatukan dengan
+  pengaturan unduhan (SOCKS5/HTTP, host, port, user, pass).
+- Profile baru bisa dicentang Pakai proxy.
+- Proxy kosong/mati = kill switch, IP asli tidak bocor.
+- Profile pakai proxy ada tanda PROXY di daftar.
+
+Cara update: ganti exe lama, data profile tidak hilang.

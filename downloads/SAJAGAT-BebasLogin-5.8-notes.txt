@@ -1,0 +1,11 @@
+SAJAGAT BEBAS LOGIN Android 5.8
+
+Fungsi proxy:
+- Tombol UNDUHAN diganti PENGATURAN; pengaturan proxy
+  disatukan di sana bersama pengaturan unduhan
+  (jenis SOCKS5/HTTP, host, port, username, password).
+- Profile baru bisa dicentang Pakai proxy.
+- Proxy kosong/mati = kill switch, IP asli tidak bocor.
+- Profile pakai proxy ada tanda [PROXY] di daftar.
+
+Cara update: pasang APK baru menimpa yang lama, data aman.
