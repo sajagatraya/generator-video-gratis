@@ -1,0 +1,7 @@
+SAJAGAT KAMAR AKUN Android 7.3
+
+Tombol melayang paling bawah "Refresh deteksi IP":
+sekali tekan memeriksa IP asli lalu IP proxy,
+hasil per mode, label tidak berganti serentak.
+
+Cara update: pasang menimpa versi lama, data aman.
