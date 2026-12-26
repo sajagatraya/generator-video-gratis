@@ -1,0 +1,7 @@
+SAJAGAT KAMAR AKUN Windows 1.2.9
+
+- Tombol CENTANG untuk semua: pilih banyak profile,
+  aksi HAPUS / PROXY / PINDAH KE folder.
+- Folder bertingkat maksimal 3 tingkat (A/B/C).
+
+Cara update: ganti exe lama, data profile tidak hilang.

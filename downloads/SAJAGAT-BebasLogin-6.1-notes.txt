@@ -1,0 +1,9 @@
+SAJAGAT KAMAR AKUN Android 6.1
+
+- Tombol CENTANG: pilih banyak profile sekaligus,
+  PILIH SEMUA / satu-satu / KOSONGKAN.
+- Aksi massal: HAPUS (konfirmasi berangka), PROXY
+  nyalakan/matikan, PINDAH KE folder.
+- Folder bertingkat maksimal 3 tingkat (A/B/C).
+
+Cara update: pasang menimpa versi lama, data aman.
