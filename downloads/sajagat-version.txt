@@ -1,1 +1,1 @@
-android_version=6.4
+android_version=6.5

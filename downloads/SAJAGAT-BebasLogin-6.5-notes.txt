@@ -1,0 +1,8 @@
+SAJAGAT KAMAR AKUN Android 6.5
+
+Baru: proxy SOCKS5/HTTP berpassword dengan kill switch.
+Profile yang pakai proxy hanya lewat proxy; kalau
+proxy gagal, internet profile mati dan IP asli
+tidak bocor.
+
+Cara update: pasang menimpa versi lama, data aman.
