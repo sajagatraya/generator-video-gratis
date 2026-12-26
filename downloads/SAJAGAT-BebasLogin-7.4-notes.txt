@@ -1,0 +1,7 @@
+SAJAGAT KAMAR AKUN Android 7.4
+
+Perbaikan label daftar: urutan data IP/negara
+tertua tertukar, Singapore terbaca bukan resmi.
+Sekarang daftar dan sesi konsisten.
+
+Cara update: pasang menimpa versi lama, data aman.
