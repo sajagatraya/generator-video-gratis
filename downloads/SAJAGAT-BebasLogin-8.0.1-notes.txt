@@ -1,0 +1,7 @@
+SAJAGAT KAMAR AKUN 8.0.1 (Android)
+- Bar tab baru di atas alamat: profile yang terbuka tampil sebagai tab, bisa digeser kiri-kanan kalau penuh, nama panjang dipotong "..", ketuk tab untuk pindah profile tanpa load ulang. Tanpa tombol x di tab (tutup sesi tetap tombol ✕ TUTUP).
+- Tombol + di sebelah daftar tab membuka form tambah profile yang sama dengan halaman daftar profile.
+- Nama bawaan profile baru ringkas dan otomatis: Akun 1, Akun 2, dan seterusnya.
+- Pengaturan baru "Profile baru (bawaan)": awalan nama (mis. A -> A 1, A 2), URL bawaan, dan folder bawaan. Form Pengaturan bisa digeser vertikal sampai bawah, tidak terpotong.
+- Update dari 8.0 untuk semua pengguna; profile dan login tetap, jangan uninstall.
+- Perbaikan minimize: halaman Muse/profile proxy yang sudah terbuka tidak lagi memuat ulang saat aplikasi di-minimize sebentar (mis. ambil OTP) atau pindah profile; halaman, form, dan OTP tetap utuh, tanpa halaman rumah.
