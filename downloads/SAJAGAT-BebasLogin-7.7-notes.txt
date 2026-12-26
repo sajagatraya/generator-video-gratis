@@ -1,0 +1,4 @@
+SAJAGAT KAMAR AKUN Android 7.7
+
+Profile proxy ditekan: penjelasan eksplisit di halaman browser, halaman terbuka sendiri setelah proxy terbukti, tombol Muat + fungsi tombol rumah dijelaskan.
+Audit Claude source utuh FIX_REQUIRED dicatat.
