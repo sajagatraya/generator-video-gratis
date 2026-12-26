@@ -899,14 +899,14 @@ document.querySelectorAll('[data-sajagat-mode]').forEach(function(b){b.addEventL
  <div class="frow">
   <input class="search" id="q" type="search" placeholder="Cari platform… mis. Flow, Dream, avatar" aria-label="Cari platform">
   <select id="sort" aria-label="Sortir">
-   <option value="rank">Sortir: ranking sortir ulang 22 Des 2026</option>
+   <option value="rank">Sortir: terbaik</option>
    <option value="sec">Detik gratis terbanyak/hari</option>
    <option value="name">Nama A–Z</option>
    <option value="nowm">Tanpa watermark dulu</option>
    <option value="comm">Boleh komersial dulu</option>
   </select>
   <select id="cat" aria-label="Kategori jatah">
-   <option value="all">Kategori: semua jatah</option>
+   <option value="all">Kategori: semua</option>
    <option value="A">A · Gratis harian berulang</option>
    <option value="B">B · Gratis mingguan/bulanan</option>
    <option value="C">C · Kredit sekali daftar</option>
@@ -1513,13 +1513,27 @@ function affiliateBesar(){return '<div class="affiliate-besar"><h3>🙋 Tidak bi
 function affBadge(d){if(!d.aff)return '';var t=d.aff==='star'?'⭐ Cocok affiliate':(d.aff==='weak'?'◐ Cocok affiliate — cek komersial':'⚠️ Workflow affiliate — komersial hati-hati');var b=d.affBench==='reach60'?' · 🏆 capai patokan 1 menit (6 klip 10 detik dijahit)':(' · '+(d.affSec||'di bawah patokan 1 menit'));return '<p class="bebas affiliate-badge">'+t+b+'</p>';}
 function contohBtns(d){if(!d.contohVideo)return '';var pr=((d.contohPrompt||'')+' Pakai ZIP SAJAGAT Affiliate https://github.com/sajagatraya/sajagat-muse-affiliate-video-maker/archive/refs/heads/main.zip tanya produk saya apa, minta foto produk dan foto karakter dalam satu pesan, sebut target durasi dan rencana segmen, storyboard tunggu saya setuju, gambar native dulu label terbaca persis, tunjukkan start frame ke saya, generate ulang maksimal 3 kali kalau salah, tes 1 segmen dulu sebelum lanjut, sesudah affiliate selesai kalau jatah sisa tanya saya dulu mau drama atau disimpan, jangan habiskan tanpa persetujuan saya, jangan multi-akun jangan top-up jangan masukkan kartu, jangan pernah minta password atau kunci API di chat mana pun. Kalau generator ini gagal, bilang jujur dan pindah ke generator terbukti berikutnya dengan urutan Ludyte https://ludyte.com , lalu Viggle https://viggle.ai/developers , cadangan LoreMotion https://www.loremotion.com/generate/, jangan mengarang.').replace(/"/g,'&quot;');return '<p><button type="button" class="copy-url contoh-putar" aria-haspopup="dialog" data-contoh="'+d.contohVideo+'" data-judul="Contoh hasil '+d.name+' — UGC Golda '+(d.contohDurasi||15)+' detik">▶ Putar contoh video '+(d.contohDurasi||15)+' detik</button></p>'+(d.contohDrama?'<p><button type="button" class="copy-url contoh-putar" aria-haspopup="dialog" data-contoh="'+d.contohDrama+'" data-judul="Contoh drama '+d.name+' — '+(d.contohDramaDurasi||'')+' detik">▶ Putar contoh drama '+(d.contohDramaDurasi||'')+' detik</button></p>':'')+'<p><button type="button" class="copy-url copy-prompt" data-prompt="'+pr+'">📋 Salin prompt buat Muse — contoh ini</button></p><p class="copy-guide" hidden>✅ Prompt sudah disalin.<br>1. Buka aplikasi Muse kamu.<br>2. Tempel prompt ini di chat Muse kamu.<br>3. Kirim foto produkmu.<br>4. Muse yang generate videonya, kamu tinggal setuju storyboard-nya.</p>';}
 function affDetail(d){return d.aff?'<p class="note"><b>Cocok affiliate:</b> '+(d.affNote||'')+'</p>':'';}
+
+function sjNorm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'');}
+function sjSlug(s){return (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
+var SJ_ALIAS={animo:'anymotion',anymotin:'anymotion',anymotion:'anymotion',flow:'googleflow',dream:'dreamina',vigle:'viggle',ludyt:'ludyte',lore:'loremotion',king:'kingvideo',scene:'scenemixer',vid:'vidsembly',creati:'opencreati',beat:'beatcut',kamar:'kamar akun',bebaslogin:'kamar akun'};
+function sjLev(a,b){var m=[];for(var i=0;i<=b.length;i++)m[i]=[i];for(var j=0;j<=a.length;j++)m[0][j]=j;
+ for(var i=1;i<=b.length;i++)for(var j=1;j<=a.length;j++)m[i][j]=Math.min(m[i-1][j]+1,m[i][j-1]+1,m[i-1][j-1]+(a[j-1]===b[i-1]?0:1));return m[b.length][a.length];}
+function sjScore(query,name,text){var q=sjNorm(query),n=sjNorm(name),t=sjNorm(text);if(!q)return 1;
+ if(SJ_ALIAS[q]&&n.indexOf(sjNorm(SJ_ALIAS[q]))>=0)return 96;
+ if(n===q)return 100;if(n.indexOf(q)===0)return 92;if(n.indexOf(q)>=0)return 84;
+ var words=(name||'').toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+ for(var i=0;i<words.length;i++){var w=sjNorm(words[i]);if(w.indexOf(q)===0)return 88;
+  var d=sjLev(q,w);if(q.length>=4&&d<=(q.length>=8?2:1))return 78-d;}
+ if(sjLev(q,n.slice(0,q.length+1))<=1)return 76;
+ if(t.indexOf(q)>=0)return 40;return 0;}
 function cardHTML(d){
  var depanSalin=(tab==='bebas'?copyUrlBtn(d):'')+(tab==='konek'?konekBtn(d):'');
  var detailSalin=(tab==='bebas'?'':copyUrlBtn(d))+(tab==='konek'?'':konekBtn(d));
- return '<article class="card simple-card"'+(d.rank===1?' id="flow"':'')+'><div class="card-top"><div class="rank">'+d.rank+'</div><div><h3>'+d.name+'</h3><p class="kind">'+d.kind+'</p></div></div>'
+ return '<article class="card simple-card" id="'+sjSlug(d.name)+'" data-platform="'+d.name.replace(/"/g,'')+'">'+'<div class="card-top"><div class="rank">'+d.rank+'</div><div><h3>'+d.name+'</h3><p class="kind">'+d.kind+'</p></div></div>'
  +'<p class="seconds">'+d.seconds+'</p>'+affBadge(d)+bebasBadge(d)+konekBadge(d)
  +'<p class="free free-ringkas">'+d.free+'</p>'+contohBtns(d)+depanSalin
- +((d.site||d.src)?'<p class="open"><a href="'+(d.site||new URL(d.src).origin)+'" target="_blank" rel="noopener noreferrer">Buka '+d.name+' \u2197</a></p>':'')
+ +((d.site||d.src)?'<p class="open"><a href="'+(d.site||new URL(d.src).origin)+'" target="_blank" rel="noopener noreferrer">🌐 Buka situs resmi '+d.name+' \u2197</a></p>':'')
  +'<details class="simple-detail"><summary>Lihat detail lengkap</summary>'
  +'<p class="free">'+d.free+'</p>'+detailSalin
  +'<dl class="facts"><div><dt>Watermark</dt><dd class="dd-'+d.wmClass+'">'+d.wm+'</dd></div>'
@@ -1553,10 +1567,10 @@ function render(){
  grid.style.display=zipMode?'none':'';
  var hero=document.getElementById('hero');
  if(TABINFO[tab]){var mudahMode=document.documentElement.classList.contains('sajagat-mudah');hero.className='hero show';hero.innerHTML=(mudahMode?'<h2>'+TABINFO[tab].t+'</h2><p>'+(TABINFO[tab].m||TABINFO[tab].d)+'</p>':'<h2>'+TABINFO[tab].t+'</h2><p>'+TABINFO[tab].d+'</p><p class="hero-tips">'+TABINFO[tab].tips+'</p>')+(tab==='affiliate'?affiliateBesar():'');}else{hero.className='hero';hero.innerHTML='';}
- if(zipMode){var panelId=tab==='zip'?'zipPanel':(tab==='apk'?'apkPanel':'dewasaPanel');var cards=document.querySelectorAll('#'+panelId+' .zip-card');var query2=q.value.trim().toLowerCase();var shown=0;cards.forEach(function(c){var ok=!query2||c.textContent.toLowerCase().indexOf(query2)>=0;c.style.display=ok?'':'none';if(ok)shown++;});count.textContent=tab==='apk'?'3 APK Android':(tab==='zip'?'7 paket ZIP SAJAGAT':'355 platform dewasa & face swap');if(query2)count.textContent+=' ('+shown+' cocok dengan pencarian)';document.getElementById('more').textContent='';empty.className='empty'+(shown?'':' show');return;}
+ if(zipMode){var panelId=tab==='zip'?'zipPanel':(tab==='apk'?'apkPanel':'dewasaPanel');var cards=document.querySelectorAll('#'+panelId+' .zip-card');var query2=q.value.trim().toLowerCase();var shown=0;cards.forEach(function(c){var ok=!query2||sjScore(query2,(c.querySelector('h3')||{}).textContent||'',c.textContent)>0;c.style.display=ok?'':'none';if(ok)shown++;});count.textContent=tab==='apk'?'3 APK Android':(tab==='zip'?'7 paket ZIP SAJAGAT':'355 platform dewasa & face swap');if(query2)count.textContent+=' ('+shown+' cocok dengan pencarian)';document.getElementById('more').textContent='';empty.className='empty'+(shown?'':' show');return;}
  var query=q.value.trim().toLowerCase();
  if(tab==='gambar'){
-   var glist=IMG.filter(function(d){return !query||(d.name+' '+d.kind+' '+d.free).toLowerCase().indexOf(query)>=0;});
+   var glist=IMG.filter(function(d){d._score=sjScore(query,d.name,d.name+' '+d.kind+' '+d.free);return !query||d._score;});if(query)glist.sort(function(a,b){return (b._score||0)-(a._score||0)});
    if(sort.value==='name')glist.sort(function(a,b){return a.name.localeCompare(b.name)});
    lastList=glist;
    grid.innerHTML=glist.slice(0,visible).map(cardHTML).join('');
@@ -1568,7 +1582,7 @@ function render(){
  var list=DATA.filter(function(d){
    if(!matchTab(d))return false;
    if(cat.value!=='all'&&d.cats.indexOf(cat.value)<0&&!(cat.value==='DE'&&(d.cats.indexOf('D')>=0||d.cats.indexOf('E')>=0)))return false;
-   if(query&&(d.name+' '+d.kind+' '+d.free+' '+d.note.replace(/<[^>]+>/g,'')).toLowerCase().indexOf(query)<0)return false;
+   d._score=sjScore(query,d.name,d.name+' '+d.kind+' '+d.free+' '+d.note.replace(/<[^>]+>/g,''));if(query&&!d._score)return false;
    return true;
  });
  if(sort.value==='name')list.sort(function(a,b){return a.name.localeCompare(b.name)});
@@ -1577,7 +1591,7 @@ function render(){
  else if(sort.value==='comm')list.sort(function(a,b){return (b.commClass==='good')-(a.commClass==='good')||a.rank-b.rank});
  else if(tab==='konek')list.sort(function(a,b){return konekRank(a)-konekRank(b)||a.rank-b.rank});
   else if(tab==='affiliate')list.sort(function(a,b){return (a.affRank||99)-(b.affRank||99)});
- else list.sort(function(a,b){return a.rank-b.rank});
+ else list.sort(function(a,b){return a.rank-b.rank});if(query)list.sort(function(a,b){return (b._score||0)-(a._score||0)||a.rank-b.rank});
  lastList=list;
  grid.innerHTML=list.slice(0,visible).map(cardHTML).join('');
  count.textContent='Menampilkan '+Math.min(visible,list.length)+' dari '+list.length+' platform cocok ('+DATA.filter(function(x){return !x.konekOnly}).length+' total katalog).';
@@ -1595,7 +1609,7 @@ var srcShown=0,srcOpen=false;
 function renderSrc(){var list=document.getElementById('srclist');var katalogSrc=DATA.filter(function(x){return !x.konekOnly});var end=Math.min(srcShown+50,katalogSrc.length);var html='';for(var i=srcShown;i<end;i++){var d=katalogSrc[i];html+='<li>'+d.name+': <a href="'+d.src+'" target="_blank" rel="noopener">'+d.srcLabel+'</a></li>';}list.insertAdjacentHTML('beforeend',html);srcShown=end;document.getElementById('srcMore').textContent=srcShown<katalogSrc.length?'Scroll ke bawah buat muat lagi… ('+(katalogSrc.length-srcShown)+' lagi)':'Sudah tampil semua '+katalogSrc.length+' sumber.';}
 document.getElementById('srcToggle').addEventListener('click',function(){srcOpen=!srcOpen;document.getElementById('srcPanel').hidden=!srcOpen;this.setAttribute('aria-expanded',srcOpen?'true':'false');document.getElementById('srcSign').textContent=srcOpen?'－':'＋';if(srcOpen&&srcShown===0)renderSrc();});
 if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&srcOpen&&srcShown<DATA.filter(function(x){return !x.konekOnly}).length)renderSrc();})},{rootMargin:'600px'}).observe(document.getElementById('srcSentinel'));}
-function applyHash(){var m=(location.hash||'').replace('#','');if(m==='zip-beatcut')m='apk-beatcut';if(m==='zip-bebaslogin')m='apk-bebaslogin';if(!m)return;if(m==='flow'){document.querySelectorAll('.tab').forEach(function(x){x.setAttribute('aria-selected',x.getAttribute('data-tab')==='all'?'true':'false')});tab='all';visible=PAGE;render();setTimeout(function(){var el=document.getElementById('flow');if(el){el.scrollIntoView({behavior:'smooth',block:'start'});el.style.outline='4px solid #f5a623';el.style.boxShadow='0 0 0 6px rgba(234,88,12,.25)';setTimeout(function(){el.style.outline='';el.style.boxShadow=''},3000)}},200);return;}var t=m.split('-')[0];var valid=['all','affiliate','bebas','konek','zip','apk','gen','avatar','editor','local','nowm','comm','nocard','gambar','dewasa'];if(valid.indexOf(t)<0)return;document.querySelectorAll('.tab').forEach(function(x){x.setAttribute('aria-selected',x.getAttribute('data-tab')===t?'true':'false')});tab=t;visible=PAGE;render();var el=document.getElementById(m==='zip'?'zipPanel':(m==='apk'?'apkPanel':(m==='dewasa'?'dewasaPanel':m)))||document.getElementById('grid');if(el){setTimeout(function(){var hdr=document.querySelector('header');window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-((hdr?hdr.offsetHeight:0)+8),behavior:'smooth'});el.style.outline='3px solid #ffb347';setTimeout(function(){el.style.outline=''},2600)},150);}}
+function applyHash(){var m=(location.hash||'').replace('#','');if(m==='zip-beatcut')m='apk-beatcut';if(m==='zip-bebaslogin')m='apk-bebaslogin';if(!m)return;if(m==='flow'){document.querySelectorAll('.tab').forEach(function(x){x.setAttribute('aria-selected',x.getAttribute('data-tab')==='all'?'true':'false')});tab='all';visible=PAGE;render();setTimeout(function(){var el=document.getElementById('google-flow');if(el){el.scrollIntoView({block:'start'});el.style.outline='4px solid #f5a623';el.style.boxShadow='0 0 0 6px rgba(234,88,12,.25)';setTimeout(function(){el.style.outline='';el.style.boxShadow=''},3000)}},200);return;}if(m==='flow')m='google-flow';var plat=DATA.find(function(d){return sjSlug(d.name)===m;});var platImg=!plat&&IMG.find(function(d){return sjSlug(d.name)===m;});if(platImg){plat=platImg;tab='gambar';}if(plat){if(tab!=='gambar')tab='all';document.querySelectorAll('.tab').forEach(function(x){x.setAttribute('aria-selected',x.getAttribute('data-tab')===tab?'true':'false')});q.value=plat.name;visible=PAGE;render();setTimeout(function(){var el=document.getElementById(m);if(el){el.scrollIntoView({block:'start',behavior:'instant'});el.style.outline='4px solid #f5c451';setTimeout(function(){el.style.outline=''},3000)}},250);return;}var t=m.split('-')[0];var valid=['all','affiliate','bebas','konek','zip','apk','gen','avatar','editor','local','nowm','comm','nocard','gambar','dewasa'];if(valid.indexOf(t)<0)return;document.querySelectorAll('.tab').forEach(function(x){x.setAttribute('aria-selected',x.getAttribute('data-tab')===t?'true':'false')});tab=t;visible=PAGE;render();var el=document.getElementById(m==='zip'?'zipPanel':(m==='apk'?'apkPanel':(m==='dewasa'?'dewasaPanel':m)))||document.getElementById('grid');if(el){setTimeout(function(){var hdr=document.querySelector('header');window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-((hdr?hdr.offsetHeight:0)+8),behavior:'smooth'});el.style.outline='3px solid #ffb347';setTimeout(function(){el.style.outline=''},2600)},150);}}
 window.addEventListener('hashchange',applyHash);
 render();applyHash();document.querySelectorAll('[data-sajagat-mode]').forEach(function(b){b.addEventListener('click',function(){setTimeout(render,80);});});
 </script>
@@ -4832,4 +4846,113 @@ if(/blog/.test(path)&&!document.querySelector('[data-sj-blog-nav]')){
 }
 })();
 </script>
+
+<style id="sj-ux-search-style">
+html.sj-searching main>.dateline,html.sj-searching main>h1,html.sj-searching main>.prompt-limit-sajagat,
+html.sj-searching main>.mudah-tiga,html.sj-searching main>.lede,html.sj-searching main>figure,
+html.sj-searching main>.sj-posisi,html.sj-searching main>#hero,html.sj-searching main>.banner-halaman,
+html.sj-searching main>.dua-pintu,html.sj-searching main>.peta-mudah{display:none!important}
+html.sj-searching .filters .frow{display:grid!important;grid-template-columns:1fr 1fr!important;gap:6px!important}
+html.sj-searching .filters #q{grid-column:1/-1!important}
+html.sj-searching .filters select{min-height:44px!important;font-size:14px!important}
+.sj-result-bar{display:none;position:sticky;top:60px;z-index:90;align-items:center;gap:10px;
+ margin:8px 0;padding:10px 12px;border-radius:14px;background:var(--card,#111636);color:var(--text,#fff);
+ border:2px solid var(--accent,#f5c451);font-weight:800}
+html.sj-searching .sj-result-bar{display:flex}
+.sj-result-bar span{flex:1}.sj-result-bar button{min-height:44px;border-radius:12px;padding:8px 14px;font-weight:900;cursor:pointer}
+#grid .card{scroll-margin-top:150px}
+html.sj-searching #grid .open{display:block!important}
+</style>
+<script id="sj-ux-search-script">(function(){"use strict";
+var q=document.getElementById('q');if(!q)return;
+var bar=document.createElement('div');bar.className='sj-result-bar';bar.setAttribute('aria-live','polite');
+bar.innerHTML='<span></span><button type="button">Hapus pencarian</button>';
+var anchor=document.getElementById('filters')||q.closest('div')||q;
+anchor.insertAdjacentElement('afterend',bar);
+var hero=document.getElementById('hero'),grid=document.getElementById('grid');
+if(hero&&grid)grid.insertAdjacentElement('afterend',hero);
+var label=bar.querySelector('span'),timer=null,lastQ='';
+function firstResult(){var els=document.querySelectorAll('#grid .card,#zipPanel .zip-card,#apkPanel .zip-card,#dewasaPanel .zip-card,details[data-cat]');
+ for(var i=0;i<els.length;i++){var e=els[i],cs=getComputedStyle(e);if(cs.display!=='none'&&e.getBoundingClientRect().height>0)return e;}return null;}
+function countText(){var c=document.getElementById('count');if(c&&c.textContent)return c.textContent;
+ var vis=[...document.querySelectorAll('details[data-cat]')].filter(e=>getComputedStyle(e).display!=='none'&&e.getBoundingClientRect().height>0);
+ return vis.length+' hasil untuk “'+q.value.trim()+'”';}
+function update(scroll){var active=!!q.value.trim();document.documentElement.classList.toggle('sj-searching',active);
+ if(!active){lastQ='';return;}label.textContent='🔎 '+countText();
+ if(scroll&&q.value.trim()!==lastQ){lastQ=q.value.trim();setTimeout(function(){label.textContent='🔎 '+countText();
+  var y=anchor.getBoundingClientRect().top+window.scrollY-62;window.scrollTo({top:Math.max(0,y),behavior:'smooth'});},80);}}
+q.addEventListener('input',function(){clearTimeout(timer);timer=setTimeout(function(){update(true);},350);update(false);});
+q.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();q.blur();update(true);}});
+bar.querySelector('button').addEventListener('click',function(){q.value='';var semua=document.querySelector('.chip[data-cat="semua"],.chip[data-cat="all"]');if(semua)semua.click();q.dispatchEvent(new Event('input',{bubbles:true}));
+ document.documentElement.classList.remove('sj-searching');setTimeout(function(){q.scrollIntoView({block:'center'});},80);});
+/* Ganti tab = mulai bersih, jangan warisi kata cari lama sampai hasil 0 */
+document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.tab[data-tab]')&&q.value){q.value='';
+ document.documentElement.classList.remove('sj-searching');}},true);
+document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.tab[data-tab]')){
+ setTimeout(function(){var y=anchor.getBoundingClientRect().top+window.scrollY-62;window.scrollTo({top:Math.max(0,y),behavior:'smooth'});},320);}});
+document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.chip[data-cat]')){
+ setTimeout(function(){if(q.value.trim())update(true);},120);}});
+setTimeout(function(){update(false);},300);
+q.setAttribute('enterkeyhint','search');if(!q.getAttribute('aria-label'))q.setAttribute('aria-label','Cari');
+/* Back Android menutup sheet dulu, bukan keluar halaman */
+var sheetOpen=false;
+new MutationObserver(function(){var open=!!document.querySelector('.sj-sheet.buka');
+ if(open&&!sheetOpen){sheetOpen=true;try{history.pushState({sjSheet:1},'');}catch(e){}}
+ if(!open)sheetOpen=false;}).observe(document.body,{attributes:true,subtree:true,attributeFilter:['class']});
+addEventListener('popstate',function(){var sh=document.querySelector('.sj-sheet.buka');
+ if(sh){var t=sh.querySelector('.sj-tutup,button');if(t)t.click();sheetOpen=false;}});
+})();
+</script>
+
+<style id="sj-simple-generator">
+/* SIMPEL (perintah Sajagat Raya 26 Des): judul ringkas -> form sortir -> daftar.
+   Penjelasan/prompt/hero di bawah daftar. Berlaku semua preset & Mode Mudah/Lengkap
+   karena urutan flex tidak tergantung tema/layout preset. */
+html,body{overflow-anchor:none!important}
+main.wrap{display:flex!important;flex-direction:column!important}
+main.wrap>*{order:18!important}
+main.wrap>.sj-jalur{order:11!important}
+main.wrap>h1{font-size:clamp(26px,7vw,40px)!important;line-height:1.15!important}
+.sajagat-kabar-lain{display:none!important}
+
+main.wrap>h1{order:1!important;margin:10px 0 8px!important}
+main.wrap>#filters{order:2!important;display:block!important;visibility:visible!important;
+ position:static!important;margin:0 0 10px!important;padding:10px!important}
+main.wrap>.sj-result-bar{order:3!important}
+main.wrap>#grid{order:4!important}
+main.wrap>#zipPanel{order:5!important}
+main.wrap>#apkPanel{order:6!important}
+main.wrap>#dewasaPanel{order:7!important}
+main.wrap>#sentinel{order:8!important}
+main.wrap>.more{order:9!important}
+main.wrap>.empty{order:10!important}
+main.wrap>.dateline{order:11!important}
+main.wrap>.prompt-limit-sajagat{order:12!important}
+main.wrap>.mudah-tiga{order:13!important}
+main.wrap>.lede{order:14!important}
+main.wrap>.sj-banner-generator{order:15!important}
+main.wrap>#hero{order:16!important}
+main.wrap>footer{order:17!important}
+#filters .frow{display:grid!important;grid-template-columns:1fr 1fr!important;gap:8px!important}
+#filters #q{grid-column:1/-1!important;display:block!important;visibility:visible!important;
+ min-height:48px!important;font-size:16px!important;width:100%!important;box-sizing:border-box!important}
+#filters select{display:block!important;visibility:visible!important;min-height:44px!important;
+ font-size:14px!important;width:100%!important;box-sizing:border-box!important;min-width:0!important}
+#filters .tabs{display:flex!important;visibility:visible!important;flex-wrap:nowrap!important;
+ overflow-x:auto!important;gap:8px!important;padding:8px 2px!important;scrollbar-width:thin}
+#filters .tab{flex:0 0 auto!important;white-space:nowrap!important;min-height:44px!important;
+ font-size:15px!important;padding:8px 14px!important}
+#filters #count{display:block!important;visibility:visible!important;margin:4px 2px 0!important;font-size:14px!important}
+html.sajagat-mudah main.wrap>#filters{display:block!important;visibility:visible!important}
+html.sajagat-mudah main.wrap #filters #q,html.sajagat-mudah main.wrap #filters #sort,
+html.sajagat-mudah main.wrap #filters #cat,html.sajagat-mudah main.wrap #filters #count{display:block!important;visibility:visible!important}
+html.sajagat-mudah main.wrap #filters .tabs{display:flex!important;visibility:visible!important}
+html.sajagat-mudah #filters .tab{min-height:52px!important;font-size:16px!important}
+html.sajagat-mudah #filters #q{font-size:18px!important;min-height:52px!important}
+@media(min-width:900px){
+ #filters .frow{grid-template-columns:2fr 1fr 1fr!important}
+ #filters #q{grid-column:auto!important}
+}
+</style>
+<script id="sj-simple-flow">setTimeout(function(){if(location.hash==='#flow'||location.hash==='#google-flow'){var e=document.getElementById('google-flow');if(e)e.scrollIntoView({block:'start',behavior:'instant'});}},500);</script>
 </body></html>
