@@ -1,0 +1,8 @@
+SAJAGAT KAMAR AKUN Windows 1.3.1
+
+Perbaikan proxy SOCKS5: pemeriksaan IP profile Muse
+lewat proxy sekarang benar-benar mendukung SOCKS5
+berpassword (sebelumnya dukungan SOCKS belum
+dinyalakan, pemeriksaan gagal diam-diam).
+
+Cara update: ganti exe lama, data profile tidak hilang.
