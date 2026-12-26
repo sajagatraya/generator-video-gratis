@@ -1,0 +1,8 @@
+SAJAGAT KAMAR AKUN Android 6.3
+
+Perbaikan proxy berpassword: pemeriksaan IP profile
+Muse lewat proxy sekarang mengirim username/password
+proxy (sebelumnya tidak, jadi proxy SOCKS5 berpassword
+gagal verifikasi IP walau isian sudah benar).
+
+Cara update: pasang menimpa versi lama, data aman.
