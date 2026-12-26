@@ -1,0 +1,9 @@
+SAJAGAT BEBAS LOGIN Android 5.9
+
+- Edit profile: menu profile ada ceklist Pakai Proxy
+  (nyalakan/matikan), selain saat buat profile baru.
+- Profile Muse pakai proxy: pemeriksaan IP lewat proxy,
+  IP proxy wajib negara resmi Muse baru boleh buka.
+  Tanpa proxy, IP asli wajib negara resmi seperti biasa.
+
+Cara update: pasang APK baru menimpa yang lama, data aman.

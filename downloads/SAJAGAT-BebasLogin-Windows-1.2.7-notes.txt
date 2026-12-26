@@ -1,0 +1,7 @@
+SAJAGAT BEBAS LOGIN Windows 1.2.7
+
+- Edit profile: menu klik kanan ada ceklist Pakai Proxy.
+- Profile Muse pakai proxy: pemeriksaan IP lewat proxy,
+  wajib negara resmi Muse baru boleh buka.
+
+Cara update: ganti exe lama, data profile tidak hilang.
