@@ -1,5 +1,7 @@
 SAJAGAT KAMAR AKUN Windows 1.3.5 (tetap 1.3.5)
+- Proxy Massal: dialog NYALAKAN SEMUA / MATIKAN SEMUA / Batal (Batal tidak mengubah apa pun)
+- Vonis IP per profile per mode: profile Pakai proxy hanya vonis IP proxy, profile langsung hanya vonis IP asli; label IP asli + IP proxy terpisah, refresh memeriksa keduanya
 - Prompt bulk CENTANG
 - Selesai menyimpan semua pengaturan termasuk proxy
 - Proxy SOCKS5/HTTP lewat forwarder lokal seperti Nord
-SHA256 40fb5c43f4f6ce953c9e8db29d1509a078bb5ff4e2c0a6a86a04bfc4d384640c
+SHA256 41fcd2690d6af67dbaa686474b207db696032cfd746e8c8f232faf07c32c1aa6
