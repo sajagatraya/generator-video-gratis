@@ -1,0 +1,7 @@
+SAJAGAT KAMAR AKUN Windows 1.3.0
+
+- Centang folder: di mode CENTANG, kotak di baris
+  folder mencentang semua profile di folder itu saja
+  termasuk subfolder. Folder lain tidak ikut.
+
+Cara update: ganti exe lama, data profile tidak hilang.

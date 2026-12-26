@@ -1,0 +1,8 @@
+SAJAGAT KAMAR AKUN Android 6.2
+
+- Centang folder: di mode CENTANG, centang kotak di
+  baris folder = semua profile di folder itu saja
+  (termasuk subfoldernya) ikut tercentang. Folder
+  lain tidak ikut. Hilangkan centang = lepas semua.
+
+Cara update: pasang menimpa versi lama, data aman.
