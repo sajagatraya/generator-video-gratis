@@ -4949,6 +4949,20 @@ html.sajagat-mudah main.wrap #filters #cat,html.sajagat-mudah main.wrap #filters
 html.sajagat-mudah main.wrap #filters .tabs{display:flex!important;visibility:visible!important}
 html.sajagat-mudah #filters .tab{min-height:52px!important;font-size:16px!important}
 html.sajagat-mudah #filters #q{font-size:18px!important;min-height:52px!important}
+
+/* FIX GRID PRESET (26 Des): align-items:start warisan skeleton
+   temuin/toko/galeri membuat daftar menyusut di kiri. Paksa stretch. */
+main.wrap{align-items:stretch!important}
+main.wrap>*{min-width:0!important}
+main.wrap>#grid,main.wrap>#zipPanel,main.wrap>#apkPanel,main.wrap>#dewasaPanel,
+main.wrap>#filters{width:100%!important;box-sizing:border-box!important;align-self:stretch!important}
+#grid .sj-kartu{min-width:0!important}
+#grid .sj-rapi-judul{overflow-wrap:anywhere!important}
+/* BERSIH: panel promosi/penjelasan umum milik beranda dihapus dari
+   halaman fungsi video; inti halaman = form + daftar + footer sumber. */
+main.wrap>.sj-posisi,main.wrap>#prompt-limit,main.wrap>.mudah-tiga,
+main.wrap>.lede,main.wrap>.sj-banner-generator,main.wrap>#hero,
+main.wrap>.dateline,main.wrap>.sj-lanjut{display:none!important}
 @media(min-width:900px){
  #filters .frow{grid-template-columns:2fr 1fr 1fr!important}
  #filters #q{grid-column:auto!important}
