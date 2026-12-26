@@ -1,0 +1,10 @@
+SAJAGAT BEBAS LOGIN Android 5.7
+
+Header halaman browsing dirapatkan:
+- Jarak nama profile ke baris alamat lebih rapat.
+- Jarak baris alamat ke baris tombol lebih rapat.
+- Info IP address juga dirapatkan.
+- Tombol PINDAH/TUTUP SESI/PROMPT/DAFTAR centered rapi.
+- Nama profile tetap satu baris di paling atas.
+
+Cara update: pasang APK baru menimpa yang lama, data aman.
