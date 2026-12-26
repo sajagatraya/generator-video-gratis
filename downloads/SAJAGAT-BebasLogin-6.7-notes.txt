@@ -1,0 +1,9 @@
+SAJAGAT KAMAR AKUN Android 6.7
+
+Satu paket: header ungu profile proxy, halaman
+ditahan sampai exit IP terbukti lewat proxy, dan
+gerbang profile Muse tanpa proxy diperketat —
+halaman awal Muse yang tertahan tetap diperiksa,
+bukan resmi/belum terverifikasi = blokir.
+
+Cara update: pasang menimpa versi lama, data aman.
