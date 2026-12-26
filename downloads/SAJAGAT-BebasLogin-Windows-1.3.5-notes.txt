@@ -1,7 +1,18 @@
-SAJAGAT KAMAR AKUN Windows 1.3.5 (tetap 1.3.5)
-- Proxy Massal: dialog NYALAKAN SEMUA / MATIKAN SEMUA / Batal (Batal tidak mengubah apa pun)
-- Vonis IP per profile per mode: profile Pakai proxy hanya vonis IP proxy, profile langsung hanya vonis IP asli; label IP asli + IP proxy terpisah, refresh memeriksa keduanya
-- Prompt bulk CENTANG
-- Selesai menyimpan semua pengaturan termasuk proxy
-- Proxy SOCKS5/HTTP lewat forwarder lokal seperti Nord
-SHA256 41fcd2690d6af67dbaa686474b207db696032cfd746e8c8f232faf07c32c1aa6
+SAJAGAT KAMAR AKUN Windows 1.3.5 (production)
+Versi tetap 1.3.5 — build produksi dibersihkan, bukan versi baru.
+
+- Proxy generik SOCKS5/HTTP: atur di Pengaturan (⚙️), centang
+  "Pakai proxy" per profile, tekan Selesai untuk menyimpan semua
+  pengaturan termasuk proxy. Tutup sesi lalu buka lagi agar proxy
+  baru dipakai.
+- Profile dicentang Pakai proxy tapi proxy kosong/mati: internet
+  profile itu dimatikan supaya IP asli tidak bocor.
+- Klik profile langsung membuka halaman awalnya.
+- Audit token berpasangan 11 tema: tulisan, tulisan redup, aksen,
+  danger/warn/ok, avatar, badge proxy semua >=4,5:1; garis batas
+  penting >=3:1. Aksen kustom dihitung pasangannya otomatis.
+- Pengaturan dari versi lain yang tidak dikenal aplikasi ini tetap
+  dipertahankan apa adanya saat menyimpan (tidak dihapus).
+
+Catatan jujur: file ini hanya versi production/komunitas.
+SHA-256: 1f05e6acb22ea442324d0ead5c1230f7e9ae1b7eaff4a42b9a869a99d89029d1
