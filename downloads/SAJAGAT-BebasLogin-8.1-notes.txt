@@ -1,0 +1,5 @@
+SAJAGAT KAMAR AKUN 8.1 (Android)
+- Perbaikan update otomatis: versi 8.0 tidak menawarkan update 8.0.1 karena pemeriksa update lama hanya membaca dua angka versi. Rilis ini dinamai 8.1 supaya HP 8.0 dan 8.0.1 langsung melihat dan menawarkan update ini; pemeriksa update di dalam aplikasi sekarang membandingkan semua angka versi (mis. 8.1.1 berikutnya juga terbaca).
+- Semua perbaikan 8.0.1 tetap ada: bar tab profile di atas alamat (geser kiri-kanan, nama dipotong "..", tanpa tombol x), tombol + membuka form tambah profile, nama bawaan Akun 1/Akun 2 otomatis, Pengaturan awalan nama/URL/folder bawaan yang nyambung ke pembuatan profile baru, form Pengaturan bisa digeser vertikal.
+- Minimize sebentar (mis. ambil OTP) atau pindah profile tidak memuat ulang halaman; halaman, form, dan OTP tetap utuh.
+- Update dari 8.0/8.0.1 untuk semua pengguna; profile dan login tetap, jangan uninstall.
