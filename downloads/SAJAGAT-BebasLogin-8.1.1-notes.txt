@@ -1,0 +1,5 @@
+SAJAGAT KAMAR AKUN 8.1.1 (Android)
+- Header lebih rapat, halaman web lebih besar: baris nama profile yang dobel dengan tab aktif dihapus (status [PROXY AKTIF/DITAHAN] pindah ke baris IP satu baris), bar tab 50dp menjadi 48dp, padding vertikal alamat/tombol PINDAH/TUTUP/PROMPT/DAFTAR dan IP proxy dirapatkan, bar bawah tetap 48dp. Total header 187dp menjadi 162dp, web bertambah 25dp.
+- Target ketuk utama tetap 48dp tinggi, teks tidak diperkecil, header ungu saat proxy aktif tetap.
+- Semua perbaikan sebelumnya tetap: tab profile geser kiri-kanan + tombol +, nama bawaan Akun 1/Akun 2 dan Pengaturan awalan/URL/folder bawaan, minimize ambil OTP atau pindah profile tidak memuat ulang halaman.
+- HP 8.1 melihat update 8.1.1 ini. Update untuk semua pengguna; profile dan login tetap, jangan uninstall.
