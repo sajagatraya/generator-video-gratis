@@ -9,7 +9,7 @@ Perubahan limit hari:
   label hilang, tidak ada merah "limit habis", dan
   profile tetap bisa dibuka tanpa dialog penghalang.
 - Profile tidak pernah dihapus otomatis.
-- Hitungan per hari kalender (sama Android 8.1.5): pasang
+- Hitungan per hari kalender (sama seperti Android): pasang
   7 hari hari ini tampil 7, besok tampil 6, hari ke-7
   tampil 1, hari berikutnya kembali normal.
 Update dari versi sebelumnya, jangan uninstall, profile/login/prompt/auth tetap.

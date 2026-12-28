@@ -1,0 +1,5 @@
+SAJAGAT KAMAR AKUN Android 8.1.6
+- Tab anak untuk "open new tab" / popup: halaman yang membuka tab/jendela baru jadi tab anak kecil di kanan tab profile induknya, label nama situs, tombol ✕ menutup anak itu saja. Banyak tab anak bisa terbuka bersamaan, tetap ada sesudah pindah profile, Back mundur di riwayat tab anak dulu baru menutupnya. Sesi/login dan proxy sama dengan induk.
+- Tombol 🌐 CHROME di bar bawah membuka halaman yang sedang terlihat di Chrome asli, buat situs captcha Cloudflare ketat. Penting: di Chrome asli proxy profile tidak ikut, login profile tidak terbawa (login terpisah), IP asli kelihatan oleh situs. Profile berproxy diminta konfirmasi dulu; halaman Muse tidak dibuka di Chrome bila negara IP asli belum terbukti negara resmi Muse.
+Update dari versi sebelumnya, jangan uninstall, profile/login/prompt/auth tetap.
+Catatan jujur: belum dites di HP asli. Kalau ada yang aneh (tab anak kosong, tombol Chrome tidak membuka, dan sebagainya), kabari persis kejadiannya.
