@@ -1,0 +1,7 @@
+UNCENSORED_AI v2.3.0 (Android APK)
+Bukan buatan SAJAGAT — buatan pihak lain (mirip Jefry Nichol). SAJAGAT hanya membagikan file-nya.
+Fungsi: foto & video AI memakai kunci API sendiri (Viggle, XELL, WaveSpeed). Generate berbayar dari saldo/kredit akunmu.
+Peringatan: khusus dewasa 18+. Hanya wajah/foto diri sendiri atau orang yang memberi izin jelas. Jangan anak di bawah umur, jangan orang tanpa izin. Kunci API jangan dibagikan.
+Package: com.uncensoredai.mobile | versionCode 9 | Android 8.0+ | 78.403 byte
+Izin: internet, status jaringan, simpan penyimpanan (Android lama).
+SHA-256: 17c1ae669b8d1cdf4caf63b861c482895a4c68d1ede1c50b94a18da38f9dcf94
