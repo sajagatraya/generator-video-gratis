@@ -1,0 +1,15 @@
+SAJAGAT KAMAR AKUN Windows 1.4.2 (komunitas/produksi)
+Perbaikan audit relay sync (versi sama, belum diupload):
+
+- Kode sync profile divalidasi ketat persis pola
+  SBL1/SBL2.sajagat/sync/<32 hex>.<24 hex>; kode/topik saluran
+  Prompt/Auth, wildcard, dan arah tertukar ditolak.
+- Konfirmasi tingkat aplikasi (appack): pengirim baru dinyatakan
+  selesai sesudah penerima selesai dekripsi + gabung/simpan
+  (profile), pratinjau Auth siap, atau prompt tergabung.
+  Gagal di penerima = pengirim menerima pesan gagal yang jelas.
+- Data prompt divalidasi per record (id/nama/folder/isi harus
+  teks sah); satu record rusak = seluruh data ditolak, prompt
+  di PC tidak berubah.
+- Arah kode sync Auth ditegakkan backend sesuai alur tampil
+  QR/tempel; kode arah sebaliknya ditolak.

@@ -1,0 +1,6 @@
+SAJAGAT KAMAR AKUN Android 8.1.4
+- Profile/Prompt/Auth komposisi tombol sama: + TAMBAH/+FOLDER, SYNC KE PC/SYNC DARI PC, EXPORT/IMPORT, pengaturan/update.
+- Prompt sekarang sync langsung HP-PC dua arah (scan QR PC), terenkripsi, gabung tanpa menghapus. Export/import file tetap.
+- Auth sync sama pola Profile: SYNC KE PC / SYNC DARI PC scan QR PC.
+- Data/sync Profile, Prompt, Auth tetap terpisah total.
+Update dari 8.1.3, jangan uninstall, profile/login/prompt/auth tetap.
