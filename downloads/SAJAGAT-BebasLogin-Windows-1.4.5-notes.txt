@@ -1,0 +1,6 @@
+SAJAGAT KAMAR AKUN Windows 1.4.5
+- Tab anak seperti Android: halaman yang open new tab jadi tab kecil nempel masuk ke tab profile induknya, bukan jendela lepas. Anak berikutnya nempel masuk ke anak sebelumnya, jadi kelihatan satu keluarga: satu profile induk, banyak anak. Ketuk tab induk buat balik ke halaman utama profile, ketuk tab kecil buat pindah ke anaknya, tanda silang di tab kecil menutup anak itu saja. Login, proxy, dan UA tab anak sama dengan induknya. Pindah profile, tab anak tiap profile tetap kesimpan.
+- Captcha Cloudflare ketat: tombol Chrome Asli tetap jalan keluarnya di Windows. Tab anak di dalam aplikasi tidak dijanjikan meloloskan captcha ketat.
+- Panel AUTH rapi: pas setinggi sidebar, pencarian dan tombol tetap di atas, daftar akun Auth bergeser sendiri di dalam panel, baris akun ringkas (nama, kode besar, hitung mundur, ketuk kode untuk menyalin), nama panjang dipotong titik tiga. Tab Profile/Prompt/Auth komposisinya tetap sama.
+Update dari versi sebelumnya, jangan uninstall, profile/login/prompt/auth tetap.
+Catatan jujur: belum dites di PC asli. Kalau ada yang aneh (tab anak, tampilan Auth, captcha), kabari persis kejadiannya.
