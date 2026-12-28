@@ -1,0 +1,59 @@
+UNCENSORED_AI v2.3.2 (Android)
+================================
+
+PENTING — BUKAN BUATAN SAJAGAT
+Aplikasi ini BUKAN buatan SAJAGAT. Ini aplikasi pihak ketiga
+(developer: Ocassao, mirip Jefry Nichol). SAJAGAT hanya membantu
+menyediakan file-nya di sini supaya gampang diunduh. Isi, fitur,
+dan layanan di dalamnya tanggung jawab developer-nya.
+
+PERINGATAN 18+ DAN IZIN WAJAH
+- Khusus 18 tahun ke atas.
+- Hanya pakai wajah sendiri, atau wajah orang yang jelas-jelas
+  memberi izin/setuju.
+- JANGAN pakai wajah anak di bawah umur.
+- JANGAN pakai wajah orang yang tidak setuju, apalagi buat
+  menipu, memalsukan, atau merugikan orang lain.
+
+API KEY — JANGAN DIBAGIKAN
+Aplikasi ini memakai API key milik kamu sendiri (Viggle, XELL,
+WaveSpeed). API key itu seperti kata sandi saldo kamu:
+- Jangan bagikan API key ke siapa pun, termasuk yang mengaku admin.
+- Isi hanya di dalam aplikasi ini di HP kamu sendiri.
+- Generate memakai saldo/kredit akun kamu sendiri, jadi cek
+  konfirmasi biaya sebelum menekan tombol buat.
+
+CARA PASANG
+1. Unduh UNCENSORED-AI-2.3.2.apk
+2. Ketuk file-nya, izinkan "pasang aplikasi dari browser" bila
+   Android meminta.
+3. Kalau versi lama sudah terpasang, pasang menimpa saja
+   (jangan uninstall) supaya pengaturan tetap.
+4. Buka aplikasinya, isi API key di Pengaturan, tes koneksi.
+
+HASIL PEMERIKSAAN FILE OLEH SAJAGAT (28 Desember 2026)
+Pemeriksaan statis (APK tidak dijalankan) atas file yang diterima:
+- Package: com.uncensoredai.mobile
+- Versi: 2.3.2 (versionCode 11), naik dari 2.3.0 (versionCode 9)
+- Ukuran: 78.403 byte
+- SHA-256: 99f6bc23f0db95925161b24184327fa159355b6054f9b1f257c9efab19ac3907
+- Android minimum: 8.0 (minSdk 26), targetSdk 34
+- Izin: INTERNET, ACCESS_NETWORK_STATE, dan
+  WRITE_EXTERNAL_STORAGE hanya untuk Android lama
+  (maxSdkVersion 28, buat simpan hasil ke galeri).
+- TIDAK meminta izin kamera, mikrofon, kontak, SMS, lokasi,
+  atau accessibility.
+- allowBackup=false, usesCleartextTraffic=false
+  (koneksi wajib HTTPS).
+- Tidak ditemukan indikator shell/root/dynamic-dex.
+- Menurut teks di dalam aplikasi, kunci koneksi AI tersimpan
+  terenkripsi di HP; kode-nya memuat AndroidKeyStore.
+- Server yang dihubungi: api.wavespeed.ai, apis.viggle.ai,
+  studio.xelltools.com.
+- Penandatangan (signer): C=ID, O=Ocassao, CN=UNCENSORED_AI Mobile
+  SHA-256 fingerprint:
+  BB:D1:EE:EE:65:3F:F1:1A:64:19:68:C5:E1:75:17:22:AF:A8:FF:1B:FF:4E:85:49:22:92:CD:5F:F6:50:D1:09
+
+Catatan jujur: pemeriksaan statis bukan jaminan 100% aman.
+Karena ini aplikasi pihak ketiga di luar Play Store, pasang
+dengan pertimbangan sendiri. Kalau ragu, jangan pasang.
