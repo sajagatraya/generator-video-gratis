@@ -1,0 +1,11 @@
+SAJAGAT KAMAR AKUN 8.1.2 (Android) — tab AUTH (2FA) baru
+- Tab ketiga 🔐 AUTH sejajar PROFILE | PROMPT: simpan kode 2FA (TOTP/HOTP) seperti Google Authenticator, di vault terpisah total dari profile & prompt.
+- Tambah akun: scan QR 2FA (otpauth) dari situs, tempel URI otpauth, atau ketik manual dengan pratinjau kode. Duplikat ditanya timpa/lewati.
+- Kode selalu tampil dengan bar hitung mundur yang menyusut; ketuk kode untuk menyalin, clipboard dibersihkan otomatis 30 detik. Screenshot diblokir di tab AUTH.
+- Kata sandi vault OPSIONAL: bisa dipasang/diganti/dilepas kapan pun (tombol 🔑 VAULT). Dengan kata sandi, vault terkunci otomatis 10 menit; lupa kata sandi = vault tidak bisa dibuka. Tanpa kata sandi vault tetap terenkripsi kunci perangkat, tapi tidak melindungi dari orang yang bisa mengambil seluruh data aplikasi.
+- Backup codes per akun, bisa ditandai terpakai.
+- Export/import file .sblauth terpisah, selalu terenkripsi kata sandi export yang ditetapkan saat export (tidak ada export polos); import menampilkan pratinjau gabung dulu.
+- Sync langsung Auth antar perangkat lewat relay yang sama dengan kanal terpisah (kode SBAUTH1/SBAUTH2), terenkripsi kata sandi sync yang ditetapkan pengguna.
+- Semua fitur sebelumnya tetap. Update untuk semua pengguna; profile dan login tetap, jangan uninstall.
+- Perbaikan audit keamanan sebelum rilis: auto-lock menutup semua dialog Auth (backup codes/form/kata sandi) dan tetap jalan walau pindah tab; ganti/lepas kata sandi vault batal bersih bila gagal simpan; aturan gabung sync/import disamakan dengan Windows (penghapusan menang, backup code terpakai tidak hidup lagi, tombstone disimpan selamanya); kode sync hanya menerima topik resmi; status backup code format lama Windows terbaca.
+- Konflik sync/import ber-cap waktu sama sekarang diputus deterministik (hasil sama dari arah mana pun), bukan versi lokal yang dipertahankan.

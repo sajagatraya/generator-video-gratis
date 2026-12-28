@@ -1,0 +1,83 @@
+SAJAGAT KAMAR AKUN Windows 1.4.0 (komunitas/produksi)
+Baru: tab AUTH (Authenticator 2FA) sejajar PROFILE | PROMPT.
+Pasangan Android 8.1.2 (sajagat-version.txt: android 8.1.2, windows 1.4.0).
+
+- TOTP (RFC 6238) + HOTP (RFC 4226), SHA1/SHA256/SHA512, 6/7/8 digit,
+  periode bisa diatur. Kode selalu tampil, ketuk kode untuk menyalin,
+  ada bar + angka hitung mundur. Clipboard dikosongkan otomatis setelah
+  30 detik bila isinya masih kode itu (best-effort).
+- Tambah akun: tempel URI otpauth:// (dari QR 2FA layanan) atau isi
+  manual, dengan pratinjau kode sebelum simpan. Kamera Windows belum
+  (fase 2). Folder, catatan, tautan opsional ke profile, kode cadangan
+  per akun (bisa ditandai terpakai).
+- Kata sandi vault OPSIONAL, bisa ditambah/ganti/hapus kapan saja.
+  Tanpa kata sandi, vault TETAP terenkripsi AES-256-GCM dengan kunci
+  acak perangkat (file auth-vault.device-key di samping vault, sama
+  seperti Android) — batasnya jujur: melindungi dari salinan file vault
+  saja, bukan dari orang yang membuka aplikasi atau mengambil seluruh
+  folder data (kunci ikut di sana). Aplikasi memperingatkan terus.
+  Vault polos dari build awal 1.4.0 dimigrasi otomatis ke terenkripsi.
+  Dengan kata sandi, vault terenkripsi AES-256-GCM +
+  PBKDF2-HMAC-SHA256 600.000 iterasi dan terkunci otomatis setelah
+  10 menit tanpa aktivitas. Lupa kata sandi = vault tidak bisa dibuka.
+- Export/import .sblauth terpisah total dari sync profile/prompt.
+  Export SELALU terenkripsi kata sandi, tidak ada export polos.
+  Import menampilkan pratinjau gabung dulu (baru/diperbarui/terhapus/
+  konflik), tidak menimpa diam-diam. Daftar URI otpauth per baris
+  juga diterima. Format sama persis Android 8.1.2 (termasuk kode
+  cadangan objek code/used).
+- Sync Auth langsung dengan HP, saluran terpisah, SAMA PERSIS Android:
+  topik sajagat/auth-sync/<acak 128-bit>, kode SBAUTH1.<topik>
+  (pengirim menampilkan, penerima scan/tempel) dan SBAUTH2.<topik>
+  (penerima menampilkan, pengirim scan/tempel). Payload .sblauth
+  terenkripsi kata sandi sync yang ditetapkan pengguna (wajib, sama di
+  kedua perangkat): yang menampilkan kode menetapkannya dengan
+  konfirmasi, yang menempel kode memasukkan kata sandi yang sama.
+  Windows bisa menampilkan QR kode dan menempel kode dari HP.
+- Saat tab Auth terbuka, jendela dilindungi screenshot sebaik mungkin
+  (content protection Windows): rekaman/tangkapan layar umumnya jadi
+  hitam, tetapi kamera fisik tetap bisa memotret layar. Matikan tab
+  Auth bila ingin screenshot/share screen normal.
+- Pastikan jam Windows benar; kode TOTP salah bila jam meleset.
+- Label dialog proxy untuk profile terpilih diganti namanya
+  (sebelumnya "Proxy Massal"), fungsi sama.
+
+Catatan jujur: belum diuji di Windows asli / HP asli oleh Ren/boss;
+vektor uji resmi RFC 4226 + RFC 6238 lulus di build ini (19/19 test Auth,
+termasuk payload .sblauth bolak-balik format Android).
+Perbaikan audit Auth (versi sama, belum dirilis ulang): modal sensitif
+(kode cadangan/secret/kata sandi/sync) tertutup paksa saat vault
+terkunci manual/otomatis dan auto-lock jalan walau tab Auth tidak
+terlihat; migrasi vault polos tidak meninggalkan cadangan .bak polos
+dan kegagalan membersihkan artefak polos dilaporkan sebagai gagal
+(bukan sukses diam-diam) dengan verifikasi artefak benar-benar
+hilang; semua perubahan vault disimpan sebagai kandidat dulu baru
+dipasang (gagal simpan = tidak ada perubahan); file vault diganti
+atomik, cadangan .bak hanya dipulihkan setelah terautentikasi
+dekripsi dengan kredensial aktif, vault hilang total dibedakan dari
+pemulihan gagal (tidak dibuat ulang kosong), dan kata sandi lama
+yang sudah diganti tidak bisa memulihkan vault lama; gabung
+sync/import sama persis Android termasuk tombstone id beda yang
+menghapus duplikat hidup, akun basi tidak hidup lagi lewat id lain,
+counter HOTP duplikat ambil terbesar, dan tie-break cap waktu sama
+JSON kanonik lebih besar menang; status kode cadangan terpakai
+digabung union; tombstone hapus tidak pernah kedaluwarsa; kode sync
+hanya menerima topik persis sajagat/auth-sync/<32 hex kecil>.
+Konsistensi akhir (audit Codex terakhir): kegagalan baca balik/cleanup
+setelah ganti kredensial memulihkan vault terenkripsi sebelumnya
+(utama+.bak) atau, bila pemulihan tidak mungkin, vault baru
+terverifikasi dipasang di disk+memori dengan peringatan tampil —
+disk dan memori tidak pernah beda kata sandi; kegagalan menghapus
+file kunci perangkat lama setelah kata sandi terpasang dilaporkan
+sebagai peringatan sukses (kata sandi tetap terpasang), bukan gagal.
+Perbaikan Codex berikutnya (versi sama): rollback/batal ganti
+kredensial hanya dilaporkan setelah konsistensi file cadangan
+.bak terverifikasi — cadangan lama persis atau .bak terhapus
+terverifikasi, jadi tidak ada .bak berisi kredensial baru dari
+perubahan yang dibatalkan; bila .bak tidak bisa diperbaiki/
+dihapus, vault baru terverifikasi dipasang dengan peringatan
+atau kegagalan dinyatakan tegas tidak konsisten. Peringatan
+"kunci perangkat lama gagal dihapus" dibersihkan sesudah
+transisi kredensial berhasil (kata sandi dihapus = kunci
+perangkat dibutuhkan lagi, atau penghapusan kunci berhasil).
+SHA-256: 52f5d130834c1b7ae46f33852a682efb4e3bf708df3207f48929970a19fb2c6f
