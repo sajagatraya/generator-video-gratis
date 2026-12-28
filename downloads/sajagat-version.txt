@@ -1,2 +1,2 @@
-android_version=8.1.4
-windows_version=1.4.2
+android_version=8.1.5
+windows_version=1.4.3

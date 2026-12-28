@@ -1,0 +1,7 @@
+SAJAGAT KAMAR AKUN Android 8.1.5
+- Limit hari bebas: pasang bebas berapa hari (1, 2, 7, dst) lewat menu profile "Atur Limit Hari" saat akun kena limit.
+- Selama masa limit kartu profile berwarna kuning dan bertuliskan "terkena limit X hari"; X berkurang setiap hari kalender (pasang 7 hari hari ini tampil 7, besok 6, hari ke-7 tampil 1).
+- Lewat masa limit, profile otomatis kembali warna normal dan tulisan limit hilang. Tidak ada merah/dialog limit habis, profile tetap bisa dibuka, dan profile tidak pernah dihapus otomatis.
+- Data profile/login/prompt/auth dan sync tetap, termasuk limit yang sudah terpasang.
+Update dari versi sebelumnya, jangan uninstall, profile/login/prompt/auth tetap.
+Catatan jujur: belum diuji di HP asli.

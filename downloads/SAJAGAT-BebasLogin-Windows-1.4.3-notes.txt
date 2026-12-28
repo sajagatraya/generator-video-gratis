@@ -1,0 +1,16 @@
+SAJAGAT KAMAR AKUN Windows 1.4.3 (komunitas/produksi)
+Perubahan limit hari:
+
+- Atur Limit Hari: isi bebas berapa hari (1-3650).
+- Selama limit aktif, profile berwarna kuning/amber
+  (bukan hijau Muse, bukan putih biasa) dengan label
+  "terkena limit X hari" yang berkurang tiap hari.
+- Lewat masa limit, profile kembali normal sendiri:
+  label hilang, tidak ada merah "limit habis", dan
+  profile tetap bisa dibuka tanpa dialog penghalang.
+- Profile tidak pernah dihapus otomatis.
+- Hitungan per hari kalender (sama Android 8.1.5): pasang
+  7 hari hari ini tampil 7, besok tampil 6, hari ke-7
+  tampil 1, hari berikutnya kembali normal.
+Update dari versi sebelumnya, jangan uninstall, profile/login/prompt/auth tetap.
+Catatan jujur: belum diuji di Windows asli.
