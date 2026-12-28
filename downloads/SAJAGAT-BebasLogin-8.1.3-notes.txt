@@ -1,0 +1,9 @@
+SAJAGAT KAMAR AKUN 8.1.3 (Android) — Auth sesederhana Google Authenticator + folder Auth
+
+- Tambah Auth hanya dua pilihan: Scan QR code atau Enter setup key.
+- Enter setup key hanya 3 isian: Name, Auth code / secret, dan Key type (Time-based bawaan / Counter-based).
+- Nama hasil Scan QR otomatis tampil "Issuer: account". Daftar Auth bersih: nama, kode besar, hitung mundur, ketuk untuk menyalin.
+- Folder Auth maks 3 tingkat, seperti folder Profile/Prompt. Folder ikut vault terenkripsi, export/import, dan sync Auth, termasuk folder kosong.
+- File lama tetap bisa dibuka. Export/import, sync, backup codes, dan vault kata sandi opsional tetap ada.
+- Profile, login, dan vault Auth tetap. Pasang menimpa versi lama, jangan uninstall.
+- Catatan jujur: belum diuji di HP asli.

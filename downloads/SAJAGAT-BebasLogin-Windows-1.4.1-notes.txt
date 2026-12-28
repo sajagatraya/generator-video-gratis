@@ -1,0 +1,9 @@
+SAJAGAT KAMAR AKUN Windows 1.4.1 — Auth sesederhana Google Authenticator + folder Auth
+
+- Tambah Auth hanya dua pilihan: Scan QR (memilih gambar QR) atau Enter setup key.
+- Enter setup key hanya 3 isian: nama akun, kode autentikasi (setup key/secret), dan jenis kunci Time-based (bawaan) atau Counter-based.
+- Nama hasil scan otomatis tampil "Issuer: account". Daftar Auth bersih: nama, kode besar, hitung mundur, ketuk kode untuk menyalin.
+- Folder Auth maks 3 tingkat, seperti folder Profile/Prompt. Folder ikut vault Auth, export/import, dan sync.
+- File lama tetap bisa dibuka. Export/import, sync, backup codes, dan vault kata sandi opsional tetap ada.
+- Profile dan login tetap. Ganti exe lama dengan yang baru, jangan hapus data profile.
+- Catatan jujur: belum diuji di Windows asli.
