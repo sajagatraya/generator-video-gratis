@@ -1,0 +1,9 @@
+SAJAGAT KAMAR AKUN Windows 1.4.6
+- Ingat folder browse terakhir untuk semua profile: browse/upload gambar di profile mana pun, ganti profile lalu browse lagi membuka di folder yang sama.
+- Bisa diatur di Pengaturan: "Ingat folder browse terakhir untuk semua profile" (bawaan menyala). Matikan bila tiap profile mau ingat foldernya sendiri.
+- Pemilih file aplikasi (export/import, gambar QR Auth) ikut membuka di folder browse terakhir.
+- Catatan: profile yang sesinya sudah terbuka ikut folder bersama mulai sesi berikutnya (tutup sesi lalu buka lagi).
+- Isi tab stabil, tidak hilang-hilang: pindah tab/profile dan buka menu/modal tidak lagi menyembunyikan isi tab.
+- Renderer tab yang crash dimuat ulang otomatis, sesi/login tetap.
+Update buat semua pengguna, jangan uninstall, profile/login/prompt/auth tetap.
+Catatan jujur: belum dites di PC asli. Folder browse lintas profile dan kestabilan tab menunggu tes langsung di PC.
